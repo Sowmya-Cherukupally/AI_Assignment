@@ -1,0 +1,25 @@
+{
+  "student_id": "test_mini",
+  "education": [
+    {
+      "degree": "BTech",
+      "field": "Biomedical Engineering",
+      "institution": "IIT Hyderabad",
+      "gpa": "8.9/10",
+      "thesis": "EEG-based seizure detection"
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch"
+  ],
+  "research_interests": [
+    "brain-computer interfaces"
+  ],
+  "target_countries": [
+    "US"
+  ],
+  "target_intake": "Fall 2026",
+  "publications": [],
+  "intro_call_summary": "Wants to work on BCI for motor rehabilitation"
+}

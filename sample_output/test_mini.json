@@ -1,0 +1,3512 @@
+{
+  "student_id": "test_mini",
+  "generated_at": "2026-06-11T11:11:40.062763Z",
+  "pipeline_version": "1.0.0",
+  "total_supervisors": 76,
+  "tier_breakdown": {
+    "reach": 68,
+    "target": 8,
+    "safety": 0
+  },
+  "coverage_by_area": {
+    "brain-computer interfaces": 76
+  },
+  "supervisors": [
+    {
+      "name": "Eveline Wouters",
+      "openalex_id": "https://openalex.org/A5009640664",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 24095,
+      "works_count": 201,
+      "evidence": {
+        "papers": [
+          {
+            "title": "What is the appropriate timing for advance care planning according to patients and their relatives? A scoping review",
+            "year": 2026,
+            "url": "https://doi.org/10.1371/journal.pone.0345093"
+          },
+          {
+            "title": "Lezen over taalgrenzen heen - Meertalige leerlingen en leesbegrip:Wat de onderzoeksliteratuur ons leert ",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Using a Transdisciplinary Approach in Learning Communities for Designing Wearable Stress Management for Vulnerable Populations: Development and Usability Study",
+            "year": 2025,
+            "url": "https://doi.org/10.2196/75836"
+          },
+          {
+            "title": "Rethinking Dementia Support at Home: Bridging Gaps Between Healthcare and the Social Domain",
+            "year": 2025,
+            "url": "https://doi.org/10.1186/s12877-026-07569-6"
+          },
+          {
+            "title": "“The ‘yay’ feeling never faded, especially because I felt the improvement”: understanding adherence to a foot strengthening training in older adults through thematic analysis of interviews",
+            "year": 2025,
+            "url": "https://doi.org/10.1080/09593985.2025.2581809"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Wouters' work because her paper \"Using a Transdisciplinary Approach in Learning Communities for Designing Wearable Stress Management for Vulnerable Populations: Development and Usability Study\" demonstrates a commitment to developing wearable technologies for healthcare applications, which resonates with my own experience designing EEG-based systems, such as my undergraduate thesis on seizure detection. The transdisciplinary approach outlined in this paper also aligns with my interest in exploring the intersection of engineering and healthcare in brain-computer interfaces for motor rehabilitation. This alignment suggests that Professor Wouters' research group could provide a supportive environment for me to explore the development of wearable BCI systems for rehabilitation purposes.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 1,
+      "score": 80.0
+    },
+    {
+      "name": "Vincent Zoete",
+      "openalex_id": "https://openalex.org/A5049236772",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 43310,
+      "works_count": 292,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Structure-Conditioned Self-Supervised Learning of Residue Interaction Constraints in Protein Kinases for Variant Interpretation",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.20393799"
+          },
+          {
+            "title": "Structure-Conditioned Self-Supervised Learning of Residue Interaction Constraints in Protein Kinases for Variant Interpretation",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.20393798"
+          },
+          {
+            "title": "Attracting Cavities 3.0: Faster and More Versatile Molecular Docking for the SwissDock Webserver",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.04.21.719847"
+          },
+          {
+            "title": "Novel universal domain-centric method for protein classification",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41598-026-41142-w"
+          },
+          {
+            "title": "The CD19 CAR T hinge region influences avidity and cytotoxicity in CD19 SNP variants in B-cell Lymphoma",
+            "year": 2026,
+            "url": "https://doi.org/10.21203/rs.3.rs-8865828/v1"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Vincent Zoete's work, particularly the recent paper \"Attracting Cavities 3.0: Faster and More Versatile Molecular Docking for the SwissDock Webserver\", as it highlights the potential for advanced computational methods to drive innovation in biomedical fields, which aligns with my background in Biomedical Engineering from IIT Hyderabad. The intersection of computational power and biomedical applications in this paper resonates with my own experience in developing EEG-based seizure detection systems, where signal processing and computational techniques played a crucial role. By exploring the applications of such methods in brain-computer interfaces, I believe Professor Zoete's expertise could help me develop more sophisticated BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 2,
+      "score": 80.0
+    },
+    {
+      "name": "Marc Joliot",
+      "openalex_id": "https://openalex.org/A5020023263",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 26413,
+      "works_count": 172,
+      "evidence": {
+        "papers": [
+          {
+            "title": "The exposome of brain aging across 34 countries",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41591-026-04302-z"
+          },
+          {
+            "title": "The exposome of brain aging across 34 countries",
+            "year": 2026,
+            "url": "https://doi.org/10.17868/strath.00095949"
+          },
+          {
+            "title": "Temporal and spatial characterization of physiological noise in rs-fMRI at a high temporal resolution",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41598-025-31018-w"
+          },
+          {
+            "title": "Proteogenomics in cerebrospinal fluid and plasma reveals new biological fingerprint of cerebral small vessel disease",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s43587-025-01006-w"
+          },
+          {
+            "title": "Brain structure-function coupling – relationship with language lateralisation",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.09.05.674563"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Dr. Marc Joliot's work, particularly his recent paper \"Temporal and spatial characterization of physiological noise in rs-fMRI at a high temporal resolution\", as it highlights the importance of understanding complex brain signals, which aligns with my experience in developing EEG-based seizure detection systems, where signal processing played a crucial role. My background in analyzing brain signals has sparked a curiosity to explore their application in brain-computer interfaces, specifically for motor rehabilitation. By working with Dr. Joliot, I hope to leverage his expertise in characterizing brain signals to inform the development of more effective BCI systems.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 3,
+      "score": 80.0
+    },
+    {
+      "name": "Bryan R. Haugen",
+      "openalex_id": "https://openalex.org/A5073085667",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 42808,
+      "works_count": 315,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Telomere maintaining germline and somatic variants in thyroid cancer and melanoma",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.05.22.26353814"
+          },
+          {
+            "title": "The Year in Thyroidology 2025—Basic Science, Clinical Science, Surgical Science",
+            "year": 2025,
+            "url": "https://doi.org/10.1177/10507256251404831"
+          },
+          {
+            "title": "Tumor-infiltrating T Lymphocytes Recognize Thyroid-specific Proteins and Neo-antigens in Follicular Cell-derived Thyroid Cancers",
+            "year": 2025,
+            "url": "https://doi.org/10.1210/clinem/dgaf639"
+          },
+          {
+            "title": "MON-379 Vitamin D Signaling Expression Markers in Thyroid Tumors",
+            "year": 2025,
+            "url": "https://doi.org/10.1210/jendso/bvaf149.2154"
+          },
+          {
+            "title": "MON-392 Retinoic Acid Receptor (RAR) and Retinoid X Receptor (RXR) Expression in Preoperative Thyroid Tumor Samples",
+            "year": 2025,
+            "url": "https://doi.org/10.1210/jendso/bvaf149.2167"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Dr. Haugen's work, particularly the paper \"Tumor-infiltrating T Lymphocytes Recognize Thyroid-specific Proteins and Neo-antigens in Follicular Cell-derived Thyroid Cancers\", as it highlights the potential of leveraging specific protein recognition for targeted therapies, which resonates with my own experience in developing signal processing techniques for EEG-based seizure detection, where identifying specific biomarkers was crucial. This experience has sparked my interest in exploring how similar principles can be applied to brain-computer interfaces for motor rehabilitation. By working with Dr. Haugen, I hope to adapt my skills in signal processing and biomarker identification to the development of more effective BCIs.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 4,
+      "score": 80.0
+    },
+    {
+      "name": "Leonard Wartofsky",
+      "openalex_id": "https://openalex.org/A5004080743",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 32396,
+      "works_count": 434,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Differentiated Thyroid Cancer Is Associated With Sex-specific Immune Response",
+            "year": 2025,
+            "url": "https://doi.org/10.1210/jendso/bvaf174"
+          },
+          {
+            "title": "The Thyroid Nodule*",
+            "year": 2024,
+            "url": "https://doi.org/10.1201/9781003574293-28"
+          },
+          {
+            "title": "Myxedema coma",
+            "year": 2024,
+            "url": "https://doi.org/10.1016/b978-0-443-13825-6.00092-3"
+          },
+          {
+            "title": "PD-L1 Expression Varies in Thyroid Cancer Types and Is Associated with Decreased Progression Free Survival (PFS) in Patients with Anaplastic Thyroid Cancer",
+            "year": 2024,
+            "url": "https://doi.org/10.3390/cancers16213632"
+          },
+          {
+            "title": "LT4/LT3 Combination Therapy vs. Monotherapy with LT4 for Persistent Symptoms of Hypothyroidism: A Systematic Review",
+            "year": 2024,
+            "url": "https://doi.org/10.3390/ijms25179218"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Wartofsky's work, particularly the insights into complex physiological responses in \"Differentiated Thyroid Cancer Is Associated With Sex-specific Immune Response\", which resonates with my own experience in analyzing intricate biological signals during my thesis on EEG-based seizure detection. The nuances of signal processing and interpretation in this context have sparked my curiosity about the potential applications of similar analytical techniques in brain-computer interfaces. By exploring the intersection of signal processing and neurological rehabilitation, I believe Professor Wartofsky's expertise could provide valuable guidance for my goal of developing BCIs for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 5,
+      "score": 80.0
+    },
+    {
+      "name": "Mark Jenkinson",
+      "openalex_id": "https://openalex.org/A5004220534",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 122030,
+      "works_count": 414,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Worst-Group Equalized Odds Regularization for Multi-Attribute Fair Medical Image Classification",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Worst-Group Equalized Odds Regularization for Multi-Attribute Fair Medical Image Classification",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2605.19214"
+          },
+          {
+            "title": "Cognitive Reserve Buffers the Impact of Traumatic Events and Post-Traumatic Stress Symptoms on Mid- to Late-Life Cognitive Performance",
+            "year": 2025,
+            "url": "https://doi.org/10.31234/osf.io/uemvz_v1"
+          },
+          {
+            "title": "Utility of Baseline Pathological, Neuroimaging and Clinical Markers for Prognosis in Early Parkinson’s Disease",
+            "year": 2025,
+            "url": "https://doi.org/10.1177/08919887251397641"
+          },
+          {
+            "title": "ON-Harmony: A multi-site, multi-modal travelling-heads resource for brain MRI harmonisation",
+            "year": 2025,
+            "url": "https://doi.org/10.58530/2025/1658"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Mark Jenkinson's work because his recent paper on \"Cognitive Reserve Buffers the Impact of Traumatic Events and Post-Traumatic Stress Symptoms on Mid- to Late-Life Cognitive Performance\" highlights the complex relationships between cognitive function and neurological disorders, which resonates with my experience working on EEG-based seizure detection. This intersection of neuroscience and signal processing has sparked my interest in exploring brain-computer interfaces for motor rehabilitation, an area where I believe Professor Jenkinson's expertise could provide valuable guidance. By working with Professor Jenkinson, I hope to leverage his insights on cognitive function to develop more effective BCI systems for rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 6,
+      "score": 80.0
+    },
+    {
+      "name": "Stephen M. Smith",
+      "openalex_id": "https://openalex.org/A5066553010",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 210256,
+      "works_count": 708,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Brain Perfusion Imaging of a Large Population: Arterial Spin Labelling MRI in UK Biobank",
+            "year": 2025,
+            "url": "https://doi.org/10.7554/elife.108799"
+          },
+          {
+            "title": "Brain Perfusion Imaging of a Large Population: Arterial Spin Labelling MRI in UK Biobank",
+            "year": 2025,
+            "url": "https://doi.org/10.7554/elife.108799.1"
+          },
+          {
+            "title": "An Improved Pipeline for Constructing UK Biobank Brain Imaging Confounds",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.11.21.25340740"
+          },
+          {
+            "title": "Independent Filter Analysis for Group Discrimination in fMRI",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.11.20.689235"
+          },
+          {
+            "title": "Common variants contribute to intrinsic human brain functional networks",
+            "year": 2025,
+            "url": "https://doi.org/10.17615/sr8m-y239"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on brain perfusion imaging, as seen in your paper \"Brain Perfusion Imaging of a Large Population: Arterial Spin Labelling MRI in UK Biobank\", which highlights the potential of advanced neuroimaging techniques to inform our understanding of brain function. My own background in EEG-based seizure detection has sparked an interest in exploring the applications of neuroimaging and signal processing in brain-computer interfaces, and I believe that your research could provide valuable insights for the development of more effective BCI systems. By working with you, I hope to leverage your expertise in neuroimaging to design more sophisticated BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 7,
+      "score": 80.0
+    },
+    {
+      "name": "Robert Oostenveld",
+      "openalex_id": "https://openalex.org/A5064415146",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 53397,
+      "works_count": 291,
+      "evidence": {
+        "papers": [
+          {
+            "title": "bids-validator",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.18714488"
+          },
+          {
+            "title": "bids-validator",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.18262257"
+          },
+          {
+            "title": "bids-validator",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.18262264"
+          },
+          {
+            "title": "bids-validator",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.18235905"
+          },
+          {
+            "title": "PracticalMEEG2025: FieldTrip hands-on tutorial",
+            "year": 2025,
+            "url": "https://doi.org/10.5281/zenodo.17952083"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on the \"bids-validator\" (2026) as it highlights the importance of standardized data formatting, which I believe is crucial for developing reliable brain-computer interfaces (BCIs) for motor rehabilitation. My background in EEG-based seizure detection has taught me the value of meticulous data validation, and I am excited about the potential to apply similar principles to BCI systems. By working with you, I hope to leverage your expertise in data validation to improve the accuracy and efficacy of BCI-based motor rehabilitation systems.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 8,
+      "score": 80.0
+    },
+    {
+      "name": "Jan‐Mathijs Schoffelen",
+      "openalex_id": "https://openalex.org/A5043239814",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 28263,
+      "works_count": 223,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Alternative Thinking in Referential Communication and Emotional Action Control",
+            "year": 2026,
+            "url": "https://doi.org/10.17605/osf.io/cvph8"
+          },
+          {
+            "title": "A prospective controlled study of a wearable rhythmic vibrotactile device for tremor in Parkinson’s disease",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.clinph.2025.02.255"
+          },
+          {
+            "title": "Cycling on the Freeway: The perilous state of open-source neuroscience software",
+            "year": 2025,
+            "url": "https://doi.org/10.1162/imag_a_00554"
+          },
+          {
+            "title": "Optimal configuration of on-scalp OPMs with fixed channel counts",
+            "year": 2025,
+            "url": "https://doi.org/10.1162/imag.a.22"
+          },
+          {
+            "title": "Inter-subject correlations and their behavioral associations vary across movies: Implications for generalizability",
+            "year": 2024,
+            "url": "https://doi.org/10.1101/2024.12.03.626542"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work because your paper \"A prospective controlled study of a wearable rhythmic vibrotactile device for tremor in Parkinson’s disease\" demonstrates a strong focus on assistive technologies for motor rehabilitation, which aligns with my research interests in brain-computer interfaces for motor rehabilitation. My background in developing EEG-based seizure detection systems has provided me with a solid foundation in signal processing and neural interfaces, skills that I believe would be valuable in exploring the application of BCI technologies for motor rehabilitation. By working with you, I hope to leverage your expertise in wearable devices and motor rehabilitation to develop innovative BCI solutions that can improve the lives of individuals with motor disorders.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 9,
+      "score": 80.0
+    },
+    {
+      "name": "H. E. Cline",
+      "openalex_id": "https://openalex.org/A5109058443",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 27671,
+      "works_count": 164,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Automated coronary CT angiography plaque-lumen segmentation",
+            "year": 2009,
+            "url": "https://doi.org/10.1117/12.811328"
+          },
+          {
+            "title": "Color and texture based segmentation of molecular pathology images usING HSOMS",
+            "year": 2008,
+            "url": "https://doi.org/10.1109/isbi.2008.4540990"
+          },
+          {
+            "title": "Multi-modal imaging of histological tissue sections",
+            "year": 2008,
+            "url": "https://doi.org/10.1109/isbi.2008.4540989"
+          },
+          {
+            "title": "Toward single breath‐hold whole‐heart coverage coronary MRA using highly accelerated parallel imaging with a 32‐channel MR system",
+            "year": 2006,
+            "url": "https://doi.org/10.1002/mrm.20923"
+          },
+          {
+            "title": "32‐element receiver‐coil array for cardiac imaging",
+            "year": 2006,
+            "url": "https://doi.org/10.1002/mrm.20870"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on \"Automated coronary CT angiography plaque-lumen segmentation\" as it demonstrates expertise in medical image processing, a skillset that I believe can be adapted to analyse EEG signals, which I worked with during my thesis on EEG-based seizure detection. The intersection of signal processing and biomedical applications in your research resonates with my background in Biomedical Engineering, and I am excited about the potential to apply similar techniques to brain-computer interfaces. By working with you, I hope to leverage your expertise in image processing to develop novel signal processing methods for BCI applications, specifically in motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 10,
+      "score": 80.0
+    },
+    {
+      "name": "Gill Livingston",
+      "openalex_id": "https://openalex.org/A5068994533",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 60825,
+      "works_count": 770,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Associations of Anthropometry Measures Across 35 Years With Late-Life Plasma P-tau217 and Dementia",
+            "year": 2026,
+            "url": "https://doi.org/10.1212/wnl.0000000000218093"
+          },
+          {
+            "title": "Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta-analysis",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.04.20.26351058"
+          },
+          {
+            "title": "Cultural and linguistic adaptation and delivery of START (STrAtegies for RelaTives) for caregivers of people with dementia in India: a mixed method study",
+            "year": 2026,
+            "url": "https://doi.org/10.1080/13607863.2026.2631447"
+          },
+          {
+            "title": "Home use of a social companion AI robot in people with mild dementia or mild cognitive impairment: a feasibility and usability study (Preprint)",
+            "year": 2026,
+            "url": "https://doi.org/10.2196/preprints.94678"
+          },
+          {
+            "title": "The DREAMS START intervention for sleep in dementia: Long‐term follow‐up of a randomized controlled trial",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/alz.71274"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Gill Livingston's work, particularly the recent paper \"Associations of Anthropometry Measures Across 35 Years With Late-Life Plasma P-tau217 and Dementia\", as it highlights the importance of understanding long-term neurological changes, which resonates with my own experience in developing EEG-based seizure detection systems that require analysis of brain activity over time. My background in signal processing and analysis of EEG data has provided me with a strong foundation to explore the application of brain-computer interfaces in motor rehabilitation. By working with Professor Livingston, I hope to leverage my technical skills to investigate the potential of BCIs in promoting neurological recovery and rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 11,
+      "score": 80.0
+    },
+    {
+      "name": "Naaheed Mukadam",
+      "openalex_id": "https://openalex.org/A5086247322",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 23607,
+      "works_count": 201,
+      "evidence": {
+        "papers": [
+          {
+            "title": "The principles of Population-Level Approaches to Dementia Risk Reduction (PLADRR)",
+            "year": 2026,
+            "url": "https://doi.org/10.1371/journal.pmed.1005059"
+          },
+          {
+            "title": "Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta-analysis",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.04.20.26351058"
+          },
+          {
+            "title": "Infections and risk of common mental health disorders: a population-based matched cohort study using linked electronic health records",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.bbi.2026.106588"
+          },
+          {
+            "title": "The association between adverse experiences throughout the life-course and risk of dementia in the English Longitudinal Study of Ageing",
+            "year": 2026,
+            "url": "https://doi.org/10.1177/13872877261431801"
+          },
+          {
+            "title": "Assessing anomia across cultures and languages: A head-to-head comparison of abbreviated versions of the Copenhagen Cross-Linguistic Naming Test and Naming Assessment in Multicultural Europe in a multicultural memory clinic population",
+            "year": 2026,
+            "url": "https://doi.org/10.1017/s135561772610188x"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Naaheed Mukadam's work, particularly the recent paper on \"The principles of Population-Level Approaches to Dementia Risk Reduction (PLADRR)\", as it highlights the potential for preventative measures to mitigate neurological decline, which resonates with my own experience in developing EEG-based seizure detection systems that aim to improve neurological outcomes. The intersection of neurological health and technological innovation in this paper aligns with my research interests in brain-computer interfaces, and I believe that exploring BCI applications in motor rehabilitation could similarly benefit from a preventative or early-intervention approach. By working with Professor Mukadam, I hope to leverage their expertise in population-level health studies to inform the development of more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 12,
+      "score": 80.0
+    },
+    {
+      "name": "Francisco Herrera",
+      "openalex_id": "https://openalex.org/A5045016749",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 137656,
+      "works_count": 1313,
+      "evidence": {
+        "papers": [
+          {
+            "title": "From privacy to trust in the agentic era: a taxonomy of challenges in trustworthy federated learning through the lens of trust report 2.0",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.inffus.2026.104236"
+          },
+          {
+            "title": "Recurrence factors in familial papillary thyroid carcinoma",
+            "year": 2025,
+            "url": "https://doi.org/10.23736/s2724-6507.25.04264-2"
+          },
+          {
+            "title": "DenoGrad: A Gradient-Based Framework for Data Refinement in Tabular and Time-Series Learning",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2511.10161"
+          },
+          {
+            "title": "Semantic-Inductive Attribute Selection for Zero-Shot Learning",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2510.03260"
+          },
+          {
+            "title": "Addressing data quality decompensation in federated learning via dynamic client selection",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.future.2025.108138"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Herrera's work because his paper \"DenoGrad: A Gradient-Based Framework for Data Refinement in Tabular and Time-Series Learning\" showcases innovative approaches to refining complex data, which resonates with my experience working on EEG signal processing for seizure detection, and I believe similar techniques could be applied to develop more accurate brain-computer interfaces for motor rehabilitation. My background in biomedical engineering has provided me with a solid foundation in signal processing, and I am excited about the potential to explore its applications in BCI under Professor Herrera's guidance. By working together, I hope to leverage Professor Herrera's expertise in trustworthy federated learning to improve the robustness and reliability of BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 13,
+      "score": 80.0
+    },
+    {
+      "name": "Andriy Fedorov",
+      "openalex_id": "https://openalex.org/A5031919834",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 23312,
+      "works_count": 225,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Benchmarking of deep learning methods for generic MRI multi-organ abdominal segmentation",
+            "year": 2025,
+            "url": "https://doi.org/10.1117/1.jmi.12.6.064503"
+          },
+          {
+            "title": "The Cancer Imaging Data Commons: Paving the Way for Open Science",
+            "year": 2025,
+            "url": "https://doi.org/10.58530/2025/0940"
+          },
+          {
+            "title": "AI generated annotations for Breast, Brain, Liver, Lungs, and Prostate cancer collections in the National Cancer Institute Imaging Data Commons",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41597-025-05666-6"
+          },
+          {
+            "title": "Benchmarking of Deep Learning Methods for Generic MRI Multi-Organ Abdominal Segmentation",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2507.17971"
+          },
+          {
+            "title": "Foundation model embeddings for quantitative tumor imaging biomarkers",
+            "year": 2025,
+            "url": "https://doi.org/10.21203/rs.3.rs-6630446/v1"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Andriy Fedorov's work, particularly his paper \"AI generated annotations for Breast, Brain, Liver, Lungs, and Prostate cancer collections in the National Cancer Institute Imaging Data Commons\", as it highlights the potential of AI in annotating medical images, which resonates with my experience in developing EEG-based seizure detection algorithms that relied on accurate signal annotation. This intersection of AI and biomedical signal processing sparks my interest in exploring brain-computer interfaces, a field where Professor Fedorov's expertise in AI-driven medical imaging could provide valuable insights. By working with Professor Fedorov, I aim to leverage his expertise to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 14,
+      "score": 80.0
+    },
+    {
+      "name": "Ron Kikinis",
+      "openalex_id": "https://openalex.org/A5012263767",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 54983,
+      "works_count": 632,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Benchmarking of deep learning methods for generic MRI multi-organ abdominal segmentation",
+            "year": 2025,
+            "url": "https://doi.org/10.1117/1.jmi.12.6.064503"
+          },
+          {
+            "title": "The Cancer Imaging Data Commons: Paving the Way for Open Science",
+            "year": 2025,
+            "url": "https://doi.org/10.58530/2025/0940"
+          },
+          {
+            "title": "Medical Image Registration Meets Vision Foundation Model: Prototype Learning and Contour Awareness",
+            "year": 2025,
+            "url": "https://doi.org/10.1007/978-3-031-96628-6_6"
+          },
+          {
+            "title": "Benchmarking of Deep Learning Methods for Generic MRI Multi-Organ Abdominal Segmentation",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2507.17971"
+          },
+          {
+            "title": "AMNCutter: Affinity-Attention-Guided Multi-View Normalized Cutter for Unsupervised Surgical Instrument Segmentation",
+            "year": 2025,
+            "url": "https://doi.org/10.1109/wacv61041.2025.00445"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Ron Kikinis' work, particularly the recent paper \"Medical Image Registration Meets Vision Foundation Model: Prototype Learning and Contour Awareness\", as it highlights the potential of innovative image processing techniques, which I believe could be applied to develop more accurate brain-computer interfaces for motor rehabilitation, a field that aligns with my research interests and builds upon my experience with signal processing in my EEG-based seizure detection thesis. The intersection of medical imaging and machine learning in this paper resonates with my goal of exploring the application of similar techniques in BCI development. By working with Professor Kikinis, I hope to leverage his expertise in medical image analysis to inform the development of more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 15,
+      "score": 80.0
+    },
+    {
+      "name": "Ala Al‐Fuqaha",
+      "openalex_id": "https://openalex.org/A5008695053",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 21117,
+      "works_count": 403,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Budget-Constrained Online Retrieval-Augmented Generation: The Chunk-as-a-Service Model",
+            "year": 2026,
+            "url": "https://doi.org/10.1109/tai.2026.3666170"
+          },
+          {
+            "title": "Station-Aware Patch-Gated Temporal Transformer for Multihorizon Forecasting in Smart City Applications",
+            "year": 2025,
+            "url": "https://doi.org/10.1109/comcomap68359.2025.11353199"
+          },
+          {
+            "title": "Personalized Federated Learning With Adaptive Transformer Pruning and Hypernetwork-Driven Personalization in Wireless Networks",
+            "year": 2025,
+            "url": "https://doi.org/10.1109/tmlcn.2025.3637083"
+          },
+          {
+            "title": "A practical drone trajectory control approach for energy and data management in wireless sensor networks",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.conengprac.2025.106605"
+          },
+          {
+            "title": "Scalable and Resilient Routing for In‐Band SDNs With a Distributed Hash Table‐Based Approach",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/dac.70248"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to your work, particularly your paper on \"Budget-Constrained Online Retrieval-Augmented Generation: The Chunk-as-a-Service Model\", as it highlights the potential for efficient online processing, which resonates with my background in EEG-based seizure detection where real-time processing is crucial. The chunk-as-a-service model's focus on constrained optimization also intrigues me, as I believe similar principles could be applied to optimize brain-computer interface systems for motor rehabilitation. By exploring the intersection of online processing and BCI, I hope to contribute to the development of more efficient and adaptive motor rehabilitation technologies under your guidance.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 16,
+      "score": 80.0
+    },
+    {
+      "name": "Jonathan R. Wolpaw",
+      "openalex_id": "https://openalex.org/A5049156533",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 48191,
+      "works_count": 333,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Neurorehabilitation in the 21st Century: New Science, New Strategies, New Expectations",
+            "year": 2026,
+            "url": "https://doi.org/10.1177/15459683251412309"
+          },
+          {
+            "title": "Neuromuscular Basis of Kinematic Adaptations During Bidirectional Walking",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.02.11.705376"
+          },
+          {
+            "title": "Neuromuscular Basis of Kinematic Adaptations During Bidirectional Walking",
+            "year": 2026,
+            "url": "https://doi.org/10.2139/ssrn.6336294"
+          },
+          {
+            "title": "Characterization of cutaneous reflexes elicited from saphenous nerve stimulation",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.10.30.685609"
+          },
+          {
+            "title": "Bidirectional locomotion induces asymmetric limb adaptations",
+            "year": 2025,
+            "url": "https://doi.org/10.1152/jn.00425.2024"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Jonathan R. Wolpaw's work because his recent paper \"Neurorehabilitation in the 21st Century: New Science, New Strategies, New Expectations\" (2026) highlights the potential of innovative technologies in motor rehabilitation, which aligns with my research interests in developing brain-computer interfaces for similar applications. My background in EEG-based seizure detection has provided me with a strong foundation in neural signal processing, which I believe could be leveraged to contribute to the development of BCIs for motor rehabilitation. This alignment of interests and skills motivates me to explore the possibility of working with Professor Wolpaw to advance the field of BCI-based motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 17,
+      "score": 80.0
+    },
+    {
+      "name": "Jayanta Kumar Patra",
+      "openalex_id": "https://openalex.org/A5089392152",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 19229,
+      "works_count": 266,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Correction: Nanotechnology-enhanced Natural Products for Cancer Chemoprevention: Molecular Mechanisms and Clinical Translation",
+            "year": 2026,
+            "url": "https://doi.org/10.1208/s12248-026-01266-3"
+          },
+          {
+            "title": "Nanotechnology-enhanced Natural Products for Cancer Chemoprevention: Molecular Mechanisms and Clinical Translation",
+            "year": 2026,
+            "url": "https://doi.org/10.1208/s12248-026-01258-3"
+          },
+          {
+            "title": "Troxerutin as a bioactive flavonoid: Insights into its anticancer mechanisms and therapeutic applications",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.ejmech.2026.118885"
+          },
+          {
+            "title": "Global occurrence of mycotoxins in candies, confectionery products, and processed cereal-based products- a Review",
+            "year": 2026,
+            "url": "https://doi.org/10.15741/revbio.13.e1889"
+          },
+          {
+            "title": "Nutri-cereals as functional foods and their pharmacological intervention in gastroprotection and regulation of diabetes",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.phanu.2026.100492"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Jayanta Kumar Patra's work, particularly the paper \"Troxerutin as a bioactive flavonoid: Insights into its anticancer mechanisms and therapeutic applications\", as it highlights the potential of natural products in enhancing therapeutic outcomes, which resonates with my own experience in developing EEG-based seizure detection systems that rely on nuanced understanding of biological mechanisms. My background in biomedical engineering has provided me with a strong foundation in understanding the intricate relationships between biological systems and technological interventions, which I believe would be valuable in exploring the applications of bioactive compounds in brain-computer interfaces. By working with Professor Patra, I hope to leverage this synergy to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 18,
+      "score": 80.0
+    },
+    {
+      "name": "Bjoern Menze",
+      "openalex_id": "https://openalex.org/A5002068604",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 26169,
+      "works_count": 619,
+      "evidence": {
+        "papers": [
+          {
+            "title": "A deep-learning framework reveals whole-body perturbations at cell level",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41586-026-10535-2"
+          },
+          {
+            "title": "Brain extraction from normal and pathological images: A joint PCA/Image-Reconstruction approach",
+            "year": 2026,
+            "url": "https://doi.org/10.17615/769g-7746"
+          },
+          {
+            "title": "MRI2Qmap: multi-parametric quantitative mapping with MRI-driven denoising priors",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "MRI2Qmap: multi-parametric quantitative mapping with MRI-driven denoising priors",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2603.11316"
+          },
+          {
+            "title": "Seeing is believing - FAIR metadata for medical imaging data in the SPHN Semantic Interoperability Framework",
+            "year": 2026,
+            "url": "https://doi.org/10.21203/rs.3.rs-8901680/v1"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Menze's work on brain imaging and analysis, as seen in \"Brain extraction from normal and pathological images: A joint PCA/Image-Reconstruction approach\", which resonates with my undergraduate thesis on EEG-based seizure detection, where I had to develop algorithms to accurately extract relevant features from noisy brain signals. The intersection of brain signal processing and image analysis in this paper sparks my interest in exploring similar techniques for brain-computer interfaces, especially in the context of motor rehabilitation. By working with Professor Menze, I aim to leverage his expertise in image reconstruction and analysis to improve the accuracy and robustness of BCI systems for motor rehabilitation applications.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 19,
+      "score": 80.0
+    },
+    {
+      "name": "Koen Van Leemput",
+      "openalex_id": "https://openalex.org/A5047520245",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 17526,
+      "works_count": 218,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Correcting fat-shift from MR images with Bayesian modeling to improve segmentation of extra-cerebral tissues",
+            "year": 2026,
+            "url": "https://doi.org/10.1117/12.3085502"
+          },
+          {
+            "title": "Association between white-matter lesion volume and heart-rate variability: A comparison of T1, T1-T2 and T1-FLAIR-based segmentations using FreeSurfer SAMSEG",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.11.18.689161"
+          },
+          {
+            "title": "A Contrast‐Agnostic Method for Ultra‐High Resolution Claustrum Segmentation",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/hbm.70303"
+          },
+          {
+            "title": "BraTS-PEDs: Results of the Multi-Consortium International Pediatric Brain Tumor Segmentation Challenge 2023",
+            "year": 2025,
+            "url": "https://doi.org/10.59275/j.melba.2025-f6fg"
+          },
+          {
+            "title": "The Brain Tumor Segmentation (BraTS-METS) Challenge 2023: Brain Metastasis Segmentation on Pre-treatment MRI",
+            "year": 2025,
+            "url": "https://doi.org/10.59275/j.melba.2025-9bd3"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on correcting fat-shift from MR images, as seen in your paper \"Correcting fat-shift from MR images with Bayesian modeling to improve segmentation of extra-cerebral tissues\", which highlights the importance of accurate image processing in neuroimaging applications, an aspect that resonates with my own experience in signal processing during my EEG-based seizure detection thesis. My background in developing algorithms for EEG signal analysis has sparked an interest in exploring the application of similar techniques in brain-computer interfaces for motor rehabilitation. By working with you, I hope to leverage your expertise in image segmentation and analysis to inform the development of more accurate and reliable BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 20,
+      "score": 80.0
+    },
+    {
+      "name": "George Em Karniadakis",
+      "openalex_id": "https://openalex.org/A5009658255",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 103505,
+      "works_count": 1250,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Agents' Last Exam",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Agents' Last Exam",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2606.05405"
+          },
+          {
+            "title": "Quantifying the biophysical properties of stomatocytes in health and disease",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Automatic selection of the best neural architecture for time series forecasting",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41467-026-73687-9"
+          },
+          {
+            "title": "Quantifying the biophysical properties of stomatocytes in health and disease",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2606.05227"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on \"Quantifying the biophysical properties of stomatocytes in health and disease\" as it highlights the potential of interdisciplinary approaches in understanding complex biological systems, which resonates with my own experience of applying signal processing techniques to EEG data for seizure detection. The quantitative aspects of your research align with my analytical background in biomedical engineering, and I believe this skillset could be valuable in exploring the biophysical underpinnings of brain-computer interfaces. By working with you, I hope to leverage your expertise to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 21,
+      "score": 80.0
+    },
+    {
+      "name": "Kevin W. Eliceiri",
+      "openalex_id": "https://openalex.org/A5010413374",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 177594,
+      "works_count": 500,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Introducing ARONG, A 3D Reconstruction Method for Highly Deformed Histology",
+            "year": 2026,
+            "url": "https://doi.org/10.1007/s10278-026-01905-3"
+          },
+          {
+            "title": "A live tumor fragment platform to assess immunotherapy response in core needle biopsies while addressing challenges of tumor heterogeneity",
+            "year": 2026,
+            "url": "https://doi.org/10.1186/s12967-025-07378-2"
+          },
+          {
+            "title": "Additional file 1 of A live tumor fragment platform to assess immunotherapy response in core needle biopsies while addressing challenges of tumor heterogeneity",
+            "year": 2026,
+            "url": "https://doi.org/10.6084/m9.figshare.30994908.v1"
+          },
+          {
+            "title": "Additional file 2 of A live tumor fragment platform to assess immunotherapy response in core needle biopsies while addressing challenges of tumor heterogeneity",
+            "year": 2026,
+            "url": "https://doi.org/10.6084/m9.figshare.30994911"
+          },
+          {
+            "title": "Additional file 1 of A live tumor fragment platform to assess immunotherapy response in core needle biopsies while addressing challenges of tumor heterogeneity",
+            "year": 2026,
+            "url": "https://doi.org/10.6084/m9.figshare.30994908"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Kevin W. Eliceiri's work on developing innovative methods for assessing complex biological systems, such as the live tumor fragment platform described in \"A live tumor fragment platform to assess immunotherapy response in core needle biopsies while addressing challenges of tumor heterogeneity\", which resonates with my own experience in developing signal processing algorithms for EEG-based seizure detection, and I believe this expertise could be adapted to analyze neural signals in brain-computer interfaces for motor rehabilitation. My background in biomedical engineering and research experience in EEG-based seizure detection have provided me with a strong foundation in signal processing and analysis, skills that could be valuable in exploring the neural signals involved in BCI for motor rehabilitation. By working with Professor Eliceiri, I hope to leverage his expertise in developing novel platforms to assess complex biological systems to inform the development of more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 22,
+      "score": 80.0
+    },
+    {
+      "name": "Arnold B. Bakker",
+      "openalex_id": "https://openalex.org/A5014550530",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 181512,
+      "works_count": 744,
+      "evidence": {
+        "papers": [
+          {
+            "title": "The role of daily leadership in promoting playful work design",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Burnout in Cardiovascular Care",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.ccl.2025.09.001"
+          },
+          {
+            "title": "Exploring Relationships Using SPSS",
+            "year": 2026,
+            "url": "https://doi.org/10.4324/9781003658023-11"
+          },
+          {
+            "title": "Understanding Theory, Crafting a Conceptual Model, and Writing a Research Proposal",
+            "year": 2026,
+            "url": "https://doi.org/10.4324/9781003658023-3"
+          },
+          {
+            "title": "Exploring Group Differences Using SPSS",
+            "year": 2026,
+            "url": "https://doi.org/10.4324/9781003658023-10"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on promoting playful work design, as seen in your recent paper \"The role of daily leadership in promoting playful work design\", which resonates with my interest in developing brain-computer interfaces for motor rehabilitation, where user engagement and motivation are crucial. My background in biomedical engineering, specifically my thesis on EEG-based seizure detection, has provided me with a solid foundation in signal processing and analysis, skills that I believe could be adapted to investigate the neural correlates of motor rehabilitation. By exploring the potential of BCI in this context, I hope to contribute to the development of more effective and engaging rehabilitation protocols.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 23,
+      "score": 80.0
+    },
+    {
+      "name": "Evangelia Demerouti",
+      "openalex_id": "https://openalex.org/A5027950123",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 90844,
+      "works_count": 336,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Harness your best self! Testing the feasibility and efficacy of a novel strengths‐based internet intervention for improving employee well‐being—A two‐trial approach",
+            "year": 2026,
+            "url": "https://doi.org/10.1111/aphw.70169"
+          },
+          {
+            "title": "Burnout among postgraduate medical trainees in Lebanon: experiences and prevention strategies",
+            "year": 2026,
+            "url": "https://doi.org/10.1186/s12909-026-09537-5"
+          },
+          {
+            "title": "Burnout Among Postgraduate Medical Trainees: Experiences and Prevention Strategies",
+            "year": 2026,
+            "url": "https://doi.org/10.21203/rs.3.rs-9266292/v1"
+          },
+          {
+            "title": "Conceptualising executive coaching as a job resource for stress management: using job demands-resource theory in an intervention field study",
+            "year": 2026,
+            "url": "https://doi.org/10.1080/17521882.2026.2649594"
+          },
+          {
+            "title": "A Multilevel Model of Team-Level Work Engagement Emergence",
+            "year": 2026,
+            "url": "https://doi.org/10.1177/20413866261429483"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Evangelia Demerouti's work on leveraging novel interventions for improving well-being, as seen in her recent paper \"Harness your best self! Testing the feasibility and efficacy of a novel strengths‐based internet intervention for improving employee well‐being—A two‐trial approach\", which resonates with my background in biomedical engineering where I developed an EEG-based seizure detection system, and I believe this expertise can be translated to develop brain-computer interfaces for motor rehabilitation. My experience with EEG-based systems has sparked an interest in exploring its applications in rehabilitation, and I see potential synergies with Professor Demerouti's research in promoting well-being through innovative interventions. By working with Professor Demerouti, I hope to explore the intersection of BCI and rehabilitation, and investigate how strengths-based interventions can enhance motor rehabilitation outcomes.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 24,
+      "score": 80.0
+    },
+    {
+      "name": "Philippe Lambin",
+      "openalex_id": "https://openalex.org/A5058987737",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 71227,
+      "works_count": 1289,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Deficiencies in the Fanconi Anemia or the Homologous Recombination pathway enhance the antitumor effects of the novel hypoxia-activated prodrug CP-506",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.05.21.655302"
+          },
+          {
+            "title": "Development of a novel anti-CEACAM5 VHH for SPECT imaging and potential cancer therapy applications",
+            "year": 2025,
+            "url": "https://doi.org/10.1007/s00259-025-07321-z"
+          },
+          {
+            "title": "Harmonizing CT scanner acquisition variability in an anthropomorphic phantom: A comparative study of image-level and feature-level harmonization using GAN, ComBat, and their combination",
+            "year": 2025,
+            "url": "https://doi.org/10.1371/journal.pone.0322365"
+          },
+          {
+            "title": "Impact of synthetic data on training a deep learning model for lesion detection and classification in contrast-enhanced mammography",
+            "year": 2025,
+            "url": "https://doi.org/10.1117/1.jmi.12.s2.s22006"
+          },
+          {
+            "title": "Improving Patient Engagement in Phase 2 Clinical Trials with a Trial-specific Patient Decision Aid (tPDA): A Development and Usability Study",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.02.25.25322591"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Philippe Lambin's work because his recent paper on \"Harmonizing CT scanner acquisition variability in an anthropomorphic phantom\" demonstrates expertise in addressing variability in medical imaging, a skill that could be valuable in developing robust brain-computer interfaces (BCIs) for motor rehabilitation. As someone with a background in biomedical engineering, I appreciate the potential for interdisciplinary approaches to improve BCI technology. The professor's experience in harmonizing medical imaging data could be applied to the development of more accurate and reliable BCIs, which aligns with my research interests in using BCIs for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 25,
+      "score": 80.0
+    },
+    {
+      "name": "Seán Walsh",
+      "openalex_id": "https://openalex.org/A5068047959",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 11580,
+      "works_count": 131,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Perioperative Frailty: The need for a novel and collaborative approach.",
+            "year": 2025,
+            "url": ""
+          },
+          {
+            "title": "SAT630 Analytical Validation Of A Telomerase Reverse Transcriptase (TERT) Promoter Mutation Assay",
+            "year": 2023,
+            "url": "https://doi.org/10.1210/jendso/bvad114.2200"
+          },
+          {
+            "title": "External validation of a radiomic signature to predict p16 (HPV) status from standard CT images of anal cancer patients",
+            "year": 2023,
+            "url": "https://doi.org/10.1038/s41598-023-34162-3"
+          },
+          {
+            "title": "Deep learning based identification of bone scintigraphies containing metastatic bone disease foci",
+            "year": 2023,
+            "url": "https://doi.org/10.1186/s40644-023-00524-3"
+          },
+          {
+            "title": "Editorial: Imaging assessment of response to immunotherapy",
+            "year": 2023,
+            "url": "https://doi.org/10.3389/fonc.2022.1116315"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Seán Walsh's work because his paper \"Perioperative Frailty: The need for a novel and collaborative approach\" highlights the importance of interdisciplinary approaches in addressing complex healthcare challenges, which resonates with my own experience of working on EEG-based seizure detection, where I had to integrate engineering principles with biomedical concepts. This intersection of technology and healthcare is also evident in brain-computer interfaces, my current research interest, and I believe that exploring BCI applications in motor rehabilitation could greatly benefit from a similar collaborative mindset. By working with Professor Walsh, I hope to leverage his expertise in interdisciplinary research to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 26,
+      "score": 80.0
+    },
+    {
+      "name": "Ranjay Krishna",
+      "openalex_id": "https://openalex.org/A5032451496",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 13421,
+      "works_count": 205,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Agile Deliberation: Concept Deliberation for Subjective Visual Classification",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2512.10821"
+          },
+          {
+            "title": "OmniView: An All-Seeing Diffusion Model for 3D and 4D View Synthesis",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2512.10940"
+          },
+          {
+            "title": "Mull-Tokens: Modality-Agnostic Latent Thinking",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2512.10941"
+          },
+          {
+            "title": "OlmoEarth: Stable Latent Image Modeling for Multimodal Earth Observation",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2511.13655"
+          },
+          {
+            "title": "SIMS-V: Simulated Instruction-Tuning for Spatial Video Understanding",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2511.04668"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Ranjay Krishna's work on diffusion models, such as \"OmniView: An All-Seeing Diffusion Model for 3D and 4D View Synthesis\", as it highlights the potential for innovative signal processing techniques that could be applied to brain-computer interface systems, an area that aligns with my research interests and experience working with EEG signals in my undergraduate thesis on seizure detection. The possibility of exploring similar concepts in the context of motor rehabilitation is exciting, and I believe Professor Krishna's expertise could provide valuable insights. By working with Professor Krishna, I hope to leverage his expertise in diffusion models to develop more effective brain-computer interfaces for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 27,
+      "score": 80.0
+    },
+    {
+      "name": "Li Fei-Fei",
+      "openalex_id": "https://openalex.org/A5100450462",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 219940,
+      "works_count": 751,
+      "evidence": {
+        "papers": [
+          {
+            "title": "EchoAtlas: A Conversational, Multi-View Vision-Language Foundation Model for Echocardiography Interpretation and Clinical Reasoning",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.03.14.26348388"
+          },
+          {
+            "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2602.21198"
+          },
+          {
+            "title": "Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Exploiting Structural Properties of the Allocation Subproblem in Emergency Logistics Center Location: A Dominance-Preserving Decoder and Heuristic-Priority Discrete PSO",
+            "year": 2026,
+            "url": "https://doi.org/10.2139/ssrn.6814809"
+          },
+          {
+            "title": "EchoGraph system for automated quality assessment of echocardiography reports",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41746-025-02140-w"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Li Fei-Fei's work, particularly the recent paper \"EchoAtlas: A Conversational, Multi-View Vision-Language Foundation Model for Echocardiography Interpretation and Clinical Reasoning\", as it demonstrates the potential of multimodal learning in medical applications, which resonates with my own experience in developing EEG-based seizure detection systems. The idea of integrating multiple data sources to improve clinical outcomes aligns with my research interests in brain-computer interfaces, where multimodal signal processing can enhance the accuracy of motor intention detection. By exploring the applications of such models in motor rehabilitation, I believe I can leverage Professor Li Fei-Fei's expertise to develop more effective BCI systems.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 28,
+      "score": 80.0
+    },
+    {
+      "name": "Michael V. Sofroniew",
+      "openalex_id": "https://openalex.org/A5011858801",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 51616,
+      "works_count": 248,
+      "evidence": {
+        "papers": [
+          {
+            "title": "APP as an innate injury-response molecule",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.nbd.2026.107361"
+          },
+          {
+            "title": "Regionally mapped astrocytic responses to cortical and white matter stroke show differential roles in astrocyte-induced vascular remodeling",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.neuron.2025.09.023"
+          },
+          {
+            "title": "Neuroglia in stroke",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/b978-0-443-19102-2.00009-0"
+          },
+          {
+            "title": "Derivation and transcriptional reprogramming of border-forming wound repair astrocytes after spinal cord injury or stroke in mice",
+            "year": 2024,
+            "url": "https://doi.org/10.1038/s41593-024-01684-6"
+          },
+          {
+            "title": "Single-cell and spatial atlases of spinal cord injury in the Tabulae Paralytica",
+            "year": 2024,
+            "url": "https://doi.org/10.1038/s41586-024-07504-y"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Dr. Sofroniew's work, particularly the recent paper \"Neuroglia in stroke\", as it highlights the complex roles of astrocytes in brain injury and recovery, which resonates with my own interest in developing brain-computer interfaces for motor rehabilitation, a field where understanding the neural mechanisms of injury response is crucial. My background in EEG-based seizure detection has provided me with a solid foundation in neural signal processing, which I believe could be leveraged to investigate the potential of BCIs in promoting neuroplasticity and recovery in stroke patients. By exploring the intersection of neuroglial responses and BCI technology, I hope to contribute to the development of innovative motor rehabilitation strategies under Dr. Sofroniew's guidance.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 29,
+      "score": 80.0
+    },
+    {
+      "name": "Harry V. Vinters",
+      "openalex_id": "https://openalex.org/A5040650353",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 78381,
+      "works_count": 851,
+      "evidence": {
+        "papers": [
+          {
+            "title": "In Vitro and In Vivo Evaluation of Small-Molecule Disassemblers of Pathological Tau Fibrils",
+            "year": 2026,
+            "url": "https://doi.org/10.1021/acschemneuro.5c00940"
+          },
+          {
+            "title": "Ischemic Stroke in Hypereosinophilic Syndrome: A Clinicopathologic Study of Two Cases",
+            "year": 2025,
+            "url": "https://doi.org/10.1111/neup.70038"
+          },
+          {
+            "title": "SAT-295 Development of Isoform-Specific HDAC Degraders as a Novel Treatment Option for Corticotroph Tumors",
+            "year": 2025,
+            "url": "https://doi.org/10.1210/jendso/bvaf149.2438"
+          },
+          {
+            "title": "Deconstructing the intercellular interactome in vascular dementia with focal ischemia for therapeutic applications",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.cell.2025.06.002"
+          },
+          {
+            "title": "Noninvasive Assessment of β‐Secretase Activity Through Click Chemistry‐Mediated Enrichment of Neuronal Extracellular Vesicles to Detect Alzheimer's Disease (Adv. Sci. 26/2025)",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/advs.202570205"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Vinters' work, particularly the \"In Vitro and In Vivo Evaluation of Small-Molecule Disassemblers of Pathological Tau Fibrils\" paper, as it highlights the potential of neurotherapeutic interventions, which resonates with my own experience in developing EEG-based seizure detection systems, and I believe that exploring the application of brain-computer interfaces in motor rehabilitation could greatly benefit from a deeper understanding of neurological pathologies. My background in biomedical engineering has equipped me with a solid foundation in signal processing and neural interfaces, which I hope to leverage in investigating the neural mechanisms underlying motor rehabilitation. By working with Professor Vinters, I aim to integrate my technical expertise with his lab's expertise in neurological disorders to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 30,
+      "score": 80.0
+    },
+    {
+      "name": "Atanas G. Atanasov",
+      "openalex_id": "https://openalex.org/A5061155886",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 30796,
+      "works_count": 521,
+      "evidence": {
+        "papers": [
+          {
+            "title": "7-ketocholesterol as a theranostic target: Potential applications and future perspectives",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.chemphyslip.2026.105588"
+          },
+          {
+            "title": "From ancient roots to modern routes: a systematic review of ginger’s anti-motion sickness efficacy in randomized clinical trials and animal studies",
+            "year": 2026,
+            "url": "https://doi.org/10.2478/aspr-2026-0001"
+          },
+          {
+            "title": "The use of xylanase enzyme and inulin prebiotic supplementation to support broiler chicken production performance",
+            "year": 2026,
+            "url": "https://doi.org/10.1080/1745039x.2025.2604540"
+          },
+          {
+            "title": "Simulation of Natural Language from Brain Activity Using Wearable EEG and Deep Learning",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.01.14.26344099"
+          },
+          {
+            "title": "Comparing predictive energy-expenditure equations with indirect calorimetry in older adults living in long-term care facilities",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.exger.2026.113037"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on theranostic targets, as seen in your recent paper \"7-ketocholesterol as a theranostic target: Potential applications and future perspectives\", which highlights the potential for innovative diagnostic and therapeutic approaches. My background in biomedical engineering, specifically my thesis work on EEG-based seizure detection, has provided me with a strong foundation in signal processing and analysis, skills that I believe could be valuable in developing brain-computer interfaces for motor rehabilitation. Your research expertise in exploring novel therapeutic targets and my interest in BCI technology for motor rehabilitation applications align, and I am excited about the potential to contribute to and learn from your work.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 31,
+      "score": 80.0
+    },
+    {
+      "name": "Claudiu T. Supuran",
+      "openalex_id": "https://openalex.org/A5035013697",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 131333,
+      "works_count": 2755,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Retraction: A non-catalytic function of carbonic anhydrase IX contributes to the glycolytic phenotype and pH regulation in human breast cancer cells",
+            "year": 2026,
+            "url": "https://doi.org/10.1042/bcj20190177_ret"
+          },
+          {
+            "title": "Coumarin–Thiourea Hybrids: Structural Features Governing CA Inhibition and Antiproliferative Effects",
+            "year": 2026,
+            "url": "https://doi.org/10.3390/ijms27093743"
+          },
+          {
+            "title": "A New Series of Amino Alcohol Oxime Ethers as Activators of Human Brain Carbonic Anhydrases: Advances in Selective Activation of Human Carbonic Anhydrase VII",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/cmdc.70272"
+          },
+          {
+            "title": "Glycosyl Coumarins as Selective Inhibitors of Tumor-Associated Carbonic Anhydrase IX and XII: Synthesis, Structure–Activity Relationships, and Molecular Modeling",
+            "year": 2026,
+            "url": "https://doi.org/10.3390/ijms27083659"
+          },
+          {
+            "title": "Structural and Pharmacological Characterization of AT-121 Reveals Carbonic Anhydrase Inhibition as a Complementary Mechanism to Dual MOR/NOR Agonism",
+            "year": 2026,
+            "url": "https://doi.org/10.1021/acsmedchemlett.6c00147"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Supuran's work, particularly the recent paper \"A New Series of Amino Alcohol Oxime Ethers as Activators of Human Brain Carbonic Anhydrases: Advances in Selective Activation of Human Carbonic Anhydrase VII\", as it highlights the potential of enzymatic modulation in the brain, which resonates with my background in EEG-based seizure detection and sparks my interest in exploring similar neurophysiological mechanisms for brain-computer interfaces. My thesis experience has provided me with a solid foundation in signal processing and neural activity analysis, which I believe could be valuable in investigating the neural correlates of motor rehabilitation. By working with Professor Supuran, I hope to leverage his expertise in carbonic anhydrase research to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 32,
+      "score": 80.0
+    },
+    {
+      "name": "Ian Janssen",
+      "openalex_id": "https://openalex.org/A5009123832",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 66481,
+      "works_count": 471,
+      "evidence": {
+        "papers": [
+          {
+            "title": "JOINT EFFECT OF LIGHT AND MODERATE-TO-VIGOROUS PHYSICAL ACTIVITY ON LONGEVITY",
+            "year": 2026,
+            "url": "https://doi.org/10.1139/apnm-2025-0398"
+          },
+          {
+            "title": "Unlocking the potential of light-intensity physical activity for public health: a call to action for research.",
+            "year": 2026,
+            "url": "https://doi.org/10.26187/deakin.32312097"
+          },
+          {
+            "title": "Unlocking the potential of light-intensity physical activity for public health: a call to action for research",
+            "year": 2026,
+            "url": "https://doi.org/10.1136/bjsports-2025-111179"
+          },
+          {
+            "title": "Development and application of a scoring and visualization approach for 24-hour movement behaviours: an example based on social-emotional development in early years children",
+            "year": 2026,
+            "url": "https://doi.org/10.1186/s12966-026-01907-y"
+          },
+          {
+            "title": "The 24-Hour Movement Behavior Composition and the Risk of Dementia",
+            "year": 2025,
+            "url": "https://doi.org/10.1177/30495334251361293"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Ian Janssen's work because his recent paper \"JOINT EFFECT OF LIGHT AND MODERATE-TO-VIGOROUS PHYSICAL ACTIVITY ON LONGEVITY\" highlights the importance of physical activity in improving health outcomes, which resonates with my own interest in developing brain-computer interfaces for motor rehabilitation, where physical activity plays a crucial role in recovery. My background in biomedical engineering, particularly my thesis work on EEG-based seizure detection, has provided me with a solid foundation in signal processing and neurophysiology, skills that I believe would be valuable in exploring the application of BCIs in motor rehabilitation. This alignment of interests and skills motivates me to explore potential research opportunities under Professor Janssen's guidance.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 33,
+      "score": 80.0
+    },
+    {
+      "name": "Allana G. LeBlanc",
+      "openalex_id": "https://openalex.org/A5077147877",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 13648,
+      "works_count": 100,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Is it Time to Better Harness Artificial Intelligence for Improving Lifestyle Behaviours?",
+            "year": 2026,
+            "url": "https://doi.org/10.3389/ijph.2026.1609519"
+          },
+          {
+            "title": "Maintaining healthy lifestyle behaviours in the era of social media: Challenges and solutions",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.ypmed.2025.108395"
+          },
+          {
+            "title": "Contextualization of Diabetes: A Review of Reviews from Organisation for Economic Co-operation and Development (OECD) Countries",
+            "year": 2025,
+            "url": "https://doi.org/10.1007/s11892-024-01574-y"
+          },
+          {
+            "title": "769 Comparing history of depression and anxiety diagnoses to screening results in rural Louisiana adults",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/s0002-9629(25)00774-8"
+          },
+          {
+            "title": "Scientific sinkhole: estimating the cost of peer review based on survey data with snowball sampling",
+            "year": 2023,
+            "url": "https://doi.org/10.1186/s41073-023-00128-2"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Allana G. LeBlanc's work, particularly her recent paper \"Is it Time to Better Harness Artificial Intelligence for Improving Lifestyle Behaviours?\" which resonates with my background in biomedical engineering and my desire to explore the potential of brain-computer interfaces (BCIs) in motor rehabilitation. The intersection of AI and lifestyle behaviours in this paper sparks my interest in investigating how BCIs can be leveraged to improve motor outcomes, a prospect that aligns with my research aspirations. By working with Professor LeBlanc, I hope to integrate my EEG-based seizure detection experience with her expertise in AI-driven lifestyle interventions to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 34,
+      "score": 80.0
+    },
+    {
+      "name": "Riccardo Guidotti",
+      "openalex_id": "https://openalex.org/A5091251187",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 10102,
+      "works_count": 185,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Interpreting Federated Learning by Aggregating SHAP Explanations",
+            "year": 2026,
+            "url": "https://doi.org/10.1109/access.2026.3696009"
+          },
+          {
+            "title": "Realistic Counterfactual Explanations for Clinical AI-decision Aid on Computed Tomography for Adaptive Radiotherapy",
+            "year": 2026,
+            "url": "https://doi.org/10.24251/hicss.2026.413"
+          },
+          {
+            "title": "Evaluating Moderation in Online Social Network",
+            "year": 2025,
+            "url": ""
+          },
+          {
+            "title": "Realistic Counterfactual Explanations for Clinical AI-decision Aid on Computed Tomography for Adaptive Radiotherapy",
+            "year": 2025,
+            "url": ""
+          },
+          {
+            "title": "Evaluating Moderation in Online Social Network",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2512.20225"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on \"Interpreting Federated Learning by Aggregating SHAP Explanations\" as it highlights the potential for explainable AI in healthcare applications, which resonates with my own experience in developing an EEG-based seizure detection system for my undergraduate thesis. The idea of using explainable AI to improve the reliability of brain-computer interfaces is especially intriguing to me, given my research interests in BCI for motor rehabilitation. Your work in this area suggests that we could explore the development of more transparent and trustworthy BCI systems for rehabilitation applications.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 35,
+      "score": 80.0
+    },
+    {
+      "name": "Dino Pedreschi",
+      "openalex_id": "https://openalex.org/A5044898565",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 17657,
+      "works_count": 398,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Balancing Comfort and Growth: A Dual-Mode Theory of Human-AI Development",
+            "year": 2026,
+            "url": "https://doi.org/10.1145/3811407"
+          },
+          {
+            "title": "Learning Paradigms for Hybrid Decision-Making Systems",
+            "year": 2026,
+            "url": "https://doi.org/10.1145/3802522"
+          },
+          {
+            "title": "The Diversity Paradox revisited: Systemic Effects of Feedback Loops in Recommender Systems",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "The Diversity Paradox revisited: Systemic Effects of Feedback Loops in Recommender Systems",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2602.16315"
+          },
+          {
+            "title": "What are the important research questions to ask about VLOPs, under the DSA's new access provisions? A first summary of SDSA member responses",
+            "year": 2025,
+            "url": "https://doi.org/10.5281/zenodo.18232153"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Pedreschi's work, particularly his recent paper \"Balancing Comfort and Growth: A Dual-Mode Theory of Human-AI Development\", as it resonates with my own experience in developing EEG-based seizure detection systems, where striking a balance between user comfort and system performance was crucial. My background in biomedical engineering has provided me with a strong foundation in signal processing and neural interfaces, which I believe would be valuable in exploring the applications of brain-computer interfaces for motor rehabilitation. By working with Professor Pedreschi, I aim to leverage his expertise in human-AI development to inform the design of more effective and comfortable BCI systems for rehabilitation purposes.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 36,
+      "score": 80.0
+    },
+    {
+      "name": "Dae‐Hyeong Kim",
+      "openalex_id": "https://openalex.org/A5079017148",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 51953,
+      "works_count": 298,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Stretchable and Biodegradable Hydrogel‐Nanomembrane Electrodes for Conformal and Transient Bioelectronics",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/adfm.202532200"
+          },
+          {
+            "title": "AI-native robotic vision systems enabled by in-sensor computing",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s44335-025-00047-z"
+          },
+          {
+            "title": "Subpixel-free full-colour reflective displays via sub-1 V redox modulation",
+            "year": 2026,
+            "url": "https://doi.org/10.37188/lam.2026.044"
+          },
+          {
+            "title": "Chemically anchored metal–hydrogel bilayers for ultrasoft and metallic biointerfaces",
+            "year": 2025,
+            "url": "https://doi.org/10.1039/d5nh00540j"
+          },
+          {
+            "title": "2D Silver Nanosheet Assembly for an Isotropic, Stretchable, and Highly Conductive Nanomembrane",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/adma.202516002"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Dae-Hyeong Kim's work on \"Stretchable and Biodegradable Hydrogel-Nanomembrane Electrodes for Conformal and Transient Bioelectronics\" as it highlights the potential for innovative electrode designs in bioelectronics, which resonates with my experience in developing EEG-based seizure detection systems and sparks my interest in exploring similar technologies for brain-computer interfaces in motor rehabilitation. The possibility of leveraging such conformal and transient electrodes to create more seamless and intuitive BCI systems aligns with my research aspirations. By working with Professor Kim, I hope to contribute to and learn from his cutting-edge research in bioelectronics and its applications in BCI.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 37,
+      "score": 80.0
+    },
+    {
+      "name": "John A. Rogers",
+      "openalex_id": "https://openalex.org/A5045551635",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 111911,
+      "works_count": 1094,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Transparent, Compliant 3D Mesostructures for Precise Evaluation of Mechanical Characteristics of Organoids",
+            "year": 2026,
+            "url": "https://doi.org/10.17615/050b-ch30"
+          },
+          {
+            "title": "Transforming healthcare through in-body bioelectronic systems",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41467-026-71188-3"
+          },
+          {
+            "title": "Mechanomedicine",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s44222-025-00391-6"
+          },
+          {
+            "title": "A Bioresorbable Neural Interface for On‐Demand Thermal Pain Block",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/adfm.202530035"
+          },
+          {
+            "title": "Patterned wireless transcranial optogenetics generates artificial perception",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41593-025-02127-6"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Rogers' work on in-body bioelectronic systems, as exemplified in the paper \"Transforming healthcare through in-body bioelectronic systems\", because it resonates with my undergraduate thesis on EEG-based seizure detection, where I witnessed the potential of bioelectronic interfaces to improve human health. My experience with EEG signals has sparked a curiosity to explore their application in brain-computer interfaces for motor rehabilitation. Professor Rogers' research on bioelectronic systems has the potential to inform the development of more sophisticated BCI systems, aligning with my research aspirations.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 38,
+      "score": 80.0
+    },
+    {
+      "name": "Yongjun Wang",
+      "openalex_id": "https://openalex.org/A5100424222",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 61463,
+      "works_count": 1512,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Association of socioeconomic status with intracranial arterial plaque: mediated by cardiometabolic risk factors",
+            "year": 2026,
+            "url": "https://doi.org/10.1136/svn-2025-004457"
+          },
+          {
+            "title": "White matter hyperintensities and 90-day outcomes in patients with mild ischaemic stroke or high-risk TIA",
+            "year": 2026,
+            "url": "https://doi.org/10.1136/svn-2025-004529"
+          },
+          {
+            "title": "Lesion network mapping navigated continuous theta burst stimulation for motor recovery in acute ischaemic stroke (MASTRE): rationale and design of a randomised double-blind controlled multicentre phase 2 trial",
+            "year": 2026,
+            "url": "https://doi.org/10.1136/svn-2025-004641"
+          },
+          {
+            "title": "Distinct perforator hemodynamic phenotypes differentiate mechanisms of single subcortical infarction: In vivo evidence from 7T phase-contrast MRI",
+            "year": 2026,
+            "url": "https://doi.org/10.1177/17474930261444936"
+          },
+          {
+            "title": "Associations of Accelerated Biological Aging With the Presence and Longitudinal Progression of Cerebral Small Vessel Disease",
+            "year": 2026,
+            "url": "https://doi.org/10.1212/wnl.0000000000214818"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Wang's work because the \"Lesion network mapping navigated continuous theta burst stimulation for motor recovery in acute ischaemic stroke\" paper highlights the potential of innovative interventions for motor rehabilitation, which aligns with my research interests in brain-computer interfaces for motor rehabilitation. My background in developing an EEG-based seizure detection system has provided me with a strong foundation in signal processing and analysis, skills that could be valuable in exploring the neural mechanisms underlying motor recovery. By working with Professor Wang, I hope to leverage my technical expertise to contribute to the development of novel BCI-based therapies for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 39,
+      "score": 80.0
+    },
+    {
+      "name": "Keith T. Butler",
+      "openalex_id": "https://openalex.org/A5039665389",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 16613,
+      "works_count": 276,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Conditional Generative Models Enable Targeted Exploration of MAX Phase Design Space",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2604.27709"
+          },
+          {
+            "title": "Conditional Generative Models Enable Targeted Exploration of MAX Phase Design Space",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Materials Informatics Across the Length Scales",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2604.18086"
+          },
+          {
+            "title": "Materials Informatics Across the Length Scales",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Photocatalytic BiOX optical analysis code and raw data.",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.19423362"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Keith T. Butler's work, particularly the application of conditional generative models in \"Conditional Generative Models Enable Targeted Exploration of MAX Phase Design Space\", as I believe similar machine learning approaches could be leveraged to analyze EEG signals in brain-computer interfaces, building on my experience with EEG-based seizure detection. The potential to adapt these techniques for motor rehabilitation applications excites me, and I think Professor Butler's expertise could provide valuable insights. By exploring the intersection of machine learning and biomedical engineering, I hope to develop innovative BCI solutions under Professor Butler's guidance.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 40,
+      "score": 80.0
+    },
+    {
+      "name": "Aron Walsh",
+      "openalex_id": "https://openalex.org/A5035797693",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 76400,
+      "works_count": 986,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Platonic representation of foundation machine learning interatomic potentials",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s42256-026-01235-7"
+          },
+          {
+            "title": "Spectroscopic Signatures of Structural Disorder and Electron‐Phonon Interactions in Trigonal Selenium Thin Films for Solar Energy Harvesting",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/smtd.202501841"
+          },
+          {
+            "title": "Data-driven exploration of AB <sub>2</sub> X <sub>4</sub> (X = O, S, Se, Te) spinel chemical space",
+            "year": 2026,
+            "url": "https://doi.org/10.1039/d6dd00064a"
+          },
+          {
+            "title": "Evaluating the Potential of CsBiSCl2 as a Solar Absorber",
+            "year": 2025,
+            "url": "https://doi.org/10.29363/nanoge.matsusspring.2026.422"
+          },
+          {
+            "title": "Defect-Limited Efficiency of Pnictogen Chalcohalide Solar Cells",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2512.01531"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Aron Walsh's work, particularly the \"Platonic representation of foundation machine learning interatomic potentials\" paper, as it highlights the potential of machine learning in understanding complex systems, which resonates with my experience in developing EEG-based seizure detection models that relied on intricate pattern recognition. The intersection of machine learning and signal processing in this paper sparks my interest in exploring similar techniques for brain-computer interfaces, especially in the context of motor rehabilitation. By working with Professor Walsh, I hope to leverage his expertise in machine learning and materials science to develop innovative BCI solutions that can improve the lives of individuals with motor disorders.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 41,
+      "score": 80.0
+    },
+    {
+      "name": "Andrej Šali",
+      "openalex_id": "https://openalex.org/A5028845140",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 99430,
+      "works_count": 686,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Extending structural surfaceomics to identify aberrant conformations of tumor surface proteins as potential immunotherapy targets",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.05.15.721813"
+          },
+          {
+            "title": "Systematic discovery of pro- and anti-HIV host factors in primary human CD4+ T cells",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.cell.2026.03.046"
+          },
+          {
+            "title": "The scientific legacy of Martin Karplus from the perspective of his collaborators",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.bpj.2026.03.050"
+          },
+          {
+            "title": "Karyopherins remodel the dynamic organization of the nuclear pore complex transport barrier",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41556-025-01812-9"
+          },
+          {
+            "title": "IHMValidation: Assessment of Integrative Structure Models Deposited to the Protein Data Bank",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.jmb.2025.169598"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Šali's work, particularly the recent paper \"Extending structural surfaceomics to identify aberrant conformations of tumor surface proteins as potential immunotherapy targets\", which demonstrates the potential of interdisciplinary approaches in understanding complex biological systems, reminiscent of my own experience in applying engineering principles to biomedical problems, such as EEG-based seizure detection, during my BTech thesis. This intersection of engineering and biology sparks my interest in exploring similar synergies in brain-computer interfaces, specifically for motor rehabilitation. By working with Professor Šali, I hope to leverage his expertise in structural biology and bioinformatics to inform the development of more effective BCI systems.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 42,
+      "score": 80.0
+    },
+    {
+      "name": "David Powers",
+      "openalex_id": "https://openalex.org/A5085737719",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 10236,
+      "works_count": 457,
+      "evidence": {
+        "papers": [
+          {
+            "title": "A Bioplausible Model for the Expanding Hole Illusion: Insights into Retinal Processing and Illusory Motion",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2501.08625"
+          },
+          {
+            "title": "Can Motivational Interviewing Be Delivered Using Artificial Intelligence Chatbots? Evaluating the Capability of Gpt-4o",
+            "year": 2025,
+            "url": "https://doi.org/10.2139/ssrn.5281021"
+          },
+          {
+            "title": "Mixed methods, single case design, feasibility trial of a motivational conversational agent for rehabilitation for adults with traumatic brain injury",
+            "year": 2023,
+            "url": "https://doi.org/10.1177/02692155231216615"
+          },
+          {
+            "title": "Contrastive Visual and Language Learning for Visual Relationship Detection",
+            "year": 2022,
+            "url": ""
+          },
+          {
+            "title": "A unique case of primary focal hyperhidrosis and treatment",
+            "year": 2022,
+            "url": "https://doi.org/10.1016/j.omsc.2022.100264"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor David Powers' work because his recent paper \"Mixed methods, single case design, feasibility trial of a motivational conversational agent for rehabilitation for adults with traumatic brain injury\" demonstrates a strong focus on rehabilitation, which aligns with my interest in developing brain-computer interfaces for motor rehabilitation. My background in EEG-based seizure detection has provided me with a solid understanding of neural signal processing, which I believe could be applied to the development of more effective BCI systems for rehabilitation. By working with Professor Powers, I hope to leverage his expertise in rehabilitation technologies to explore the potential of BCIs in enhancing motor recovery outcomes.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 43,
+      "score": 80.0
+    },
+    {
+      "name": "György Buzsáki",
+      "openalex_id": "https://openalex.org/A5043247282",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 131127,
+      "works_count": 621,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Reply to ‘Rhythms alone cannot explain subjective time’",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41583-026-01025-5"
+          },
+          {
+            "title": "Non-invasive modulation of brain activity and behavior by transcranial radio frequency stimulation",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.brs.2026.103032"
+          },
+          {
+            "title": "From labels to latents: revealing state-dependent hippocampal computations with Jump Latent Variable Model",
+            "year": 2025,
+            "url": "https://doi.org/10.64898/2025.12.14.694183"
+          },
+          {
+            "title": "Non-invasive modulation of brain activity and behavior by transcranial radio frequency stimulation",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.11.27.691064"
+          },
+          {
+            "title": "Spatiotemporal patterns differentiate hippocampal sharp-wave ripples from interictal epileptiform discharges in mice and humans",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41467-025-66562-6"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor György Buzsáki's work because his recent paper \"Non-invasive modulation of brain activity and behavior by transcranial radio frequency stimulation\" (2026) highlights the potential of non-invasive modalities in modulating brain function, which resonates with my undergraduate thesis on EEG-based seizure detection, where I explored the applications of non-invasive EEG signals. This experience has sparked my interest in exploring similar non-invasive approaches for brain-computer interfaces, especially in the context of motor rehabilitation. By working with Professor Buzsáki, I hope to leverage his expertise in brain stimulation and modulation to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 44,
+      "score": 80.0
+    },
+    {
+      "name": "Christof Koch",
+      "openalex_id": "https://openalex.org/A5084822308",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 134670,
+      "works_count": 1042,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Being of One Mind",
+            "year": 2026,
+            "url": "https://doi.org/10.21428/8e6ba8ef.63fb6045"
+          },
+          {
+            "title": "Symposium Session 4 - Network Integrity and Disconnection Syndromes: New Insights from the Split-Brain",
+            "year": 2026,
+            "url": "https://doi.org/10.21428/8e6ba8ef.a531a0f9"
+          },
+          {
+            "title": "Being of One Mind",
+            "year": 2026,
+            "url": "https://doi.org/10.21428/8e6ba8ef.2a209bd3"
+          },
+          {
+            "title": "Predicting neural responses to intra- and extra-cranial electric brain stimulation by means of the reciprocity theorem",
+            "year": 2025,
+            "url": "https://doi.org/10.1371/journal.pcbi.1013782"
+          },
+          {
+            "title": "Consciousness: Moving forward by going backward",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.cub.2025.10.073"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to your work, particularly your recent paper \"Symposium Session 4 - Network Integrity and Disconnection Syndromes: New Insights from the Split-Brain\", as it highlights the complexities of brain function and disconnection, which resonates with my background in EEG-based seizure detection, where I analyzed disrupted brain activity patterns. My experience with EEG signals has sparked a curiosity about the potential of brain-computer interfaces to restore motor function, and I believe your expertise could provide valuable insights into this area. By exploring the neural correlates of motor control, I hope to contribute to the development of more effective BCI systems for motor rehabilitation under your guidance.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 45,
+      "score": 80.0
+    },
+    {
+      "name": "Jacob Biamonte",
+      "openalex_id": "https://openalex.org/A5079523895",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 8766,
+      "works_count": 117,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Improving Quantum Approximate Optimization by Noise-Directed Adaptive Remapping",
+            "year": 2025,
+            "url": "https://doi.org/10.22331/q-2025-11-06-1906"
+          },
+          {
+            "title": "Barren plateaus in variational quantum computing",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s42254-025-00813-9"
+          },
+          {
+            "title": "Mitigating quantum gate errors for variational eigensolvers using hardware-inspired zero-noise extrapolation",
+            "year": 2024,
+            "url": "https://doi.org/10.1103/physreva.110.012404"
+          },
+          {
+            "title": "Tridiagonal matrix decomposition for Hamiltonian simulation on a quantum computer",
+            "year": 2024,
+            "url": "https://doi.org/10.1103/physreva.109.052629"
+          },
+          {
+            "title": "Barren Plateaus in Variational Quantum Computing",
+            "year": 2024,
+            "url": "https://doi.org/10.48550/arxiv.2405.00781"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Jacob Biamonte's work, particularly his paper \"Barren plateaus in variational quantum computing\", as it highlights the challenges in optimizing quantum systems, which resonates with my experience in developing signal processing algorithms for EEG-based seizure detection, where optimizing signal-to-noise ratios was crucial. The intersection of quantum computing and signal processing has intriguing implications for brain-computer interfaces, my primary research interest. By exploring the application of quantum-inspired methods to BCI for motor rehabilitation, I believe I can leverage Professor Biamonte's expertise to drive innovation in this field.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 46,
+      "score": 80.0
+    },
+    {
+      "name": "Seth Lloyd",
+      "openalex_id": "https://openalex.org/A5038060570",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 67446,
+      "works_count": 555,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Quantum optical shallow networks",
+            "year": 2026,
+            "url": "https://doi.org/10.1088/2058-9565/ae73af"
+          },
+          {
+            "title": "Divide et impera: hybrid multinomial classifiers from quantum binary models",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2604.08094"
+          },
+          {
+            "title": "Divide et impera: hybrid multinomial classifiers from quantum binary models",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Quantum Stroboscopy for Time Measurements",
+            "year": 2026,
+            "url": "https://doi.org/10.1103/58vf-m1yx"
+          },
+          {
+            "title": "Efficient Quantum Emulation of Unknown Unitaries",
+            "year": 2025,
+            "url": "https://doi.org/10.1103/prxquantum.6.030346"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Seth Lloyd's work, particularly his recent paper \"Quantum optical shallow networks\", as it explores the potential of quantum systems in complex networks, which resonates with my experience in analyzing complex neural networks in EEG signals during my undergraduate thesis on seizure detection. The intersection of quantum systems and neural networks sparks my interest in investigating how brain-computer interfaces can be enhanced for motor rehabilitation. By working with Professor Lloyd, I hope to leverage his expertise in quantum systems to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 47,
+      "score": 80.0
+    },
+    {
+      "name": "Leo Breiman",
+      "openalex_id": "https://openalex.org/A5039125390",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 234275,
+      "works_count": 148,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Reflections After Refereeing Papers for NIPS",
+            "year": 2018,
+            "url": "https://doi.org/10.1201/9780429492525-2"
+          },
+          {
+            "title": "Current Research",
+            "year": 2018,
+            "url": "https://doi.org/10.1201/9780429492525-11"
+          },
+          {
+            "title": "Splitting Rules",
+            "year": 2017,
+            "url": "https://doi.org/10.1201/9781315139470-4"
+          },
+          {
+            "title": "Background",
+            "year": 2017,
+            "url": "https://doi.org/10.1201/9781315139470-1"
+          },
+          {
+            "title": "Consistency",
+            "year": 2017,
+            "url": "https://doi.org/10.1201/9781315139470-12"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to your work, particularly your paper \"Splitting Rules\", which highlights the importance of careful consideration in decision-making processes, a skill I had to employ in developing robust classification algorithms for my undergraduate thesis on EEG-based seizure detection. My experience in analyzing complex brain signals has sparked a fascination with the potential of brain-computer interfaces to improve human lives. I believe that working with you would provide me with the ideal opportunity to explore the application of BCI in motor rehabilitation, a field that aligns with my research aspirations.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 48,
+      "score": 80.0
+    },
+    {
+      "name": "Yogesh K. Dwivedi",
+      "openalex_id": "https://openalex.org/A5048622877",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 92166,
+      "works_count": 945,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Transforming project management: the impact and potential of AI agents in shaping future practice",
+            "year": 2026,
+            "url": "https://doi.org/10.1108/imds-03-2025-0295"
+          },
+          {
+            "title": "Agentic AI as a service innovation: A mixed-methods study of satisfaction, trust, and continued use",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.jik.2026.101039"
+          },
+          {
+            "title": "Hajj Tourism Gifts: How Price Fairness, Quality, Availability, and Creativity Influence Pilgrim Satisfaction and Emotional Engagement",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/jtr.70329"
+          },
+          {
+            "title": "Ethical Judgments in GenAI Environments: A Study of ChatGPT Users",
+            "year": 2026,
+            "url": "https://doi.org/10.1080/08874417.2025.2610300"
+          },
+          {
+            "title": "With a little help from my artificial friend: Functional and parasocial value in ChatGPT use",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.techsoc.2026.103220"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on \"Transforming project management: the impact and potential of AI agents in shaping future practice\" as it highlights the potential of AI in transforming practices, which resonates with my own experience of using machine learning algorithms for EEG-based seizure detection in my undergraduate thesis. The application of AI in transforming practices has sparked my interest in exploring its potential in brain-computer interfaces, especially for motor rehabilitation. By working with you, I hope to leverage your expertise in AI agents to develop innovative BCI solutions that can improve the lives of individuals with motor disorders.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 49,
+      "score": 80.0
+    },
+    {
+      "name": "Michael D. Williams",
+      "openalex_id": "https://openalex.org/A5002569790",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 25272,
+      "works_count": 520,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Liver regeneration after portal and hepatic vein embolization improves overall survival compared with portal vein embolization alone: mid-term survival analysis of the multicentre DRAGON 0 cohort",
+            "year": 2024,
+            "url": "https://doi.org/10.1093/bjs/znae087"
+          },
+          {
+            "title": "Civil-Military Relations and Peacekeeping",
+            "year": 2024,
+            "url": "https://doi.org/10.4324/9781315000909"
+          },
+          {
+            "title": "Rapid liver regeneration following PVE/HVE improves overall survival compared to PVE alone – A midterm analysis of the multicenter DRAGON 0 cohort",
+            "year": 2024,
+            "url": "https://doi.org/10.1055/s-0043-1777462"
+          },
+          {
+            "title": "223: Long Term Functional Outcomes and Important Need for Follow-Up in Neonatal And Pediatric ECMO",
+            "year": 2023,
+            "url": "https://doi.org/10.1097/01.mat.0000991004.90890.7b"
+          },
+          {
+            "title": "Refractory Immune Thrombocytopenic Purpura with Abdominal Splenosis: A Complex Case",
+            "year": 2023,
+            "url": "https://doi.org/10.1155/2023/9714457"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Michael D. Williams' work because his recent paper on \"Liver regeneration after portal and hepatic vein embolization improves overall survival compared with portal vein embolization alone: mid-term survival analysis of the multicentre DRAGON 0 cohort\" highlights the potential of interdisciplinary approaches in improving patient outcomes, which resonates with my own experience of applying engineering principles to biomedical problems, such as developing EEG-based seizure detection systems. The intersection of engineering and biology in Professor Williams' research sparks my interest in exploring similar synergies in brain-computer interfaces for motor rehabilitation. This alignment motivates me to learn from Professor Williams' expertise in translational research and its applications.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 50,
+      "score": 80.0
+    },
+    {
+      "name": "Alexandre Gramfort",
+      "openalex_id": "https://openalex.org/A5018256474",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 86047,
+      "works_count": 385,
+      "evidence": {
+        "papers": [
+          {
+            "title": "nilearn",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.19603727"
+          },
+          {
+            "title": "mne-connectivity",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Alpha power indexes working memory load for durations",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.isci.2025.114212"
+          },
+          {
+            "title": "Alpha-delta ratio as a robust marker of the impact of cerebral blood flow on EEG signal during general anesthesia",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.accpm.2025.101636"
+          },
+          {
+            "title": "POT Python Optimal Transport",
+            "year": 2025,
+            "url": "https://doi.org/10.5281/zenodo.17161062"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work because your recent paper \"Alpha power indexes working memory load for durations\" (2025) highlights the potential of EEG-based metrics in understanding cognitive processes, which resonates with my own experience of working on EEG-based seizure detection in my undergraduate thesis. The intersection of EEG signals and cognitive functions in this paper sparks my interest in exploring similar signal processing techniques for brain-computer interfaces, especially in the context of motor rehabilitation. By working with you, I hope to leverage your expertise in EEG analysis to develop more effective BCI systems for motor rehabilitation applications.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 51,
+      "score": 80.0
+    },
+    {
+      "name": "Debora S. Marks",
+      "openalex_id": "https://openalex.org/A5022191527",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 34347,
+      "works_count": 253,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Determinants of metal import and specificity in a bacterial transporter",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.03.30.714904"
+          },
+          {
+            "title": "evedesign: accessible biosequence design with a unified framework",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.03.17.712115"
+          },
+          {
+            "title": "Reviewer #1 (Public review): Identifying tissue states by spatial protein patterns related to chemotherapy response in triple-negative breast cancer",
+            "year": 2026,
+            "url": "https://doi.org/10.7554/elife.109177.1.sa2"
+          },
+          {
+            "title": "Reviewer #3 (Public review): Identifying tissue states by spatial protein patterns related to chemotherapy response in triple-negative breast cancer",
+            "year": 2026,
+            "url": "https://doi.org/10.7554/elife.109177.1.sa0"
+          },
+          {
+            "title": "Identifying tissue states by spatial protein patterns related to chemotherapy response in triple-negative breast cancer",
+            "year": 2026,
+            "url": "https://doi.org/10.7554/elife.109177"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Debora S. Marks' work, particularly the \"evedesign: accessible biosequence design with a unified framework\" paper, as it highlights the potential for innovative design frameworks to transform biomedical applications, which resonates with my own experience in developing EEG-based seizure detection systems during my undergraduate thesis. The idea of designing and optimizing biological systems also intrigues me as I explore the application of brain-computer interfaces in motor rehabilitation. By working with Professor Marks, I hope to leverage her expertise in biosequence design to inform the development of more effective BCI systems for rehabilitation purposes.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 52,
+      "score": 80.0
+    },
+    {
+      "name": "Richard M. Leahy",
+      "openalex_id": "https://openalex.org/A5054387045",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 29370,
+      "works_count": 540,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Neural Responses to Affective Sentences Reveal Signatures of Depression",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41398-026-04079-2"
+          },
+          {
+            "title": "Chronic Anemia Patients Demonstrate Diffuse Demyelination",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/ajh.70363"
+          },
+          {
+            "title": "Time-resolved EEG decoding reveals altered neural dynamics of affective semantic evaluation in depression and suicidality",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s42003-026-10108-z"
+          },
+          {
+            "title": "A Point Process Model of Skin Conductance Responses in a Stroop Task for Predicting Depression and Suicidal Ideation",
+            "year": 2026,
+            "url": "https://doi.org/10.1109/icassp55912.2026.11460710"
+          },
+          {
+            "title": "Predicting Post-Traumatic Epilepsy from Clinical Records using Large Language Model Embeddings",
+            "year": 2026,
+            "url": ""
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work because your paper \"Time-resolved EEG decoding reveals altered neural dynamics of affective semantic evaluation in depression and suicidality\" demonstrates the potential of EEG-based approaches to uncover nuanced neural mechanisms, which resonates with my own experience in developing EEG-based seizure detection systems during my undergraduate thesis. The intersection of EEG signal processing and neural dynamics in this paper sparks my interest in exploring similar techniques for brain-computer interfaces (BCIs) in motor rehabilitation. By working with you, I hope to leverage your expertise in neural decoding to develop more sophisticated BCI systems that can facilitate motor recovery.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 53,
+      "score": 80.0
+    },
+    {
+      "name": "Nikolaus Kriegeskorte",
+      "openalex_id": "https://openalex.org/A5084467223",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 31922,
+      "works_count": 316,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Decomposing how prompting steers behavior",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2606.03093"
+          },
+          {
+            "title": "Decomposing how prompting steers behavior",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Use and usability: concepts of representation in philosophy, neuroscience, cognitive science, and computer science",
+            "year": 2026,
+            "url": "https://doi.org/10.48550/arxiv.2604.13829"
+          },
+          {
+            "title": "Use and usability: concepts of representation in philosophy, neuroscience, cognitive science, and computer science",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Three and a half stages of crowd wisdom",
+            "year": 2026,
+            "url": "https://doi.org/10.1177/26339137261435121"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Nikolaus Kriegeskorte's work because his recent paper \"Decomposing how prompting steers behavior\" (2026) highlights the complex interactions between external stimuli and internal neural processes, which resonates with my own experience in developing EEG-based seizure detection systems that rely on deciphering brain activity patterns. This intersection of brain activity decoding and behavioral response is particularly relevant to my goal of exploring brain-computer interfaces for motor rehabilitation. By building on Professor Kriegeskorte's insights into how prompting influences behavior, I aim to design more effective BCI systems that can facilitate seamless communication between the brain and external devices.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 54,
+      "score": 80.0
+    },
+    {
+      "name": "Alois Knoll",
+      "openalex_id": "https://openalex.org/A5063781430",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 26061,
+      "works_count": 1729,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Non-destructive Spatial Reconstruction of Plant Leaf Starch Using Reduced-Band SWIR Spectroscopy and Chemometric Modeling",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.06.02.728709"
+          },
+          {
+            "title": "Operator Rebinding for Stream Processing on <scp>NUMA</scp> Machines",
+            "year": 2026,
+            "url": "https://doi.org/10.1002/spe.70064"
+          },
+          {
+            "title": "Design of an automated cell batch microinjection system based on magnetic tweezers for zebrafish embryos",
+            "year": 2026,
+            "url": "https://doi.org/10.1038/s41378-026-01230-3"
+          },
+          {
+            "title": "Active adaption compensation control of mechanically-docked vehicles against composite motion interferences",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.automatica.2026.112948"
+          },
+          {
+            "title": "From Flow to One Step: Real-Time Multi-Modal Trajectory Policies via Implicit Maximum Likelihood Estimation-based Distribution Distillation",
+            "year": 2026,
+            "url": ""
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Knoll's work on the design of automated systems, such as the automated cell batch microinjection system based on magnetic tweezers for zebrafish embryos, which demonstrates a high level of precision and control that I believe could be applied to the development of brain-computer interfaces for motor rehabilitation. My background in biomedical engineering, specifically my thesis work on EEG-based seizure detection, has given me a strong foundation in signal processing and analysis that I think would be valuable in exploring the potential of BCI systems. The intersection of automation and biomedical engineering in Professor Knoll's work excites me about the potential for collaboration and knowledge sharing.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 55,
+      "score": 80.0
+    },
+    {
+      "name": "Thomas H. Davenport",
+      "openalex_id": "https://openalex.org/A5018910159",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 30103,
+      "works_count": 322,
+      "evidence": {
+        "papers": [
+          {
+            "title": "&lt;p&gt;New Technologies Like AI Come with Big Claims – Borrowing the Scientific Concept of Validity Can Help Cut Through the Hype&lt;/p&gt;",
+            "year": 2026,
+            "url": "https://doi.org/10.2139/ssrn.5906825"
+          },
+          {
+            "title": "How HR Leaders Are Preparing for the AI-Enabled Workforce",
+            "year": 2026,
+            "url": "https://doi.org/10.2139/ssrn.6024256"
+          },
+          {
+            "title": "New technologies like AI come with big claims – borrowing the scientific concept of validity can help cut through the hype",
+            "year": 2025,
+            "url": "https://doi.org/10.64628/aai.vxukncpqd"
+          },
+          {
+            "title": "Can We Predict What Jobs AI Will Take?",
+            "year": 2025,
+            "url": "https://doi.org/10.1162/99608f92.8975ddd1"
+          },
+          {
+            "title": "The New Science of Customer Relationships",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/9781394320035"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Thomas H. Davenport's work, particularly his paper \"New Technologies Like AI Come with Big Claims – Borrowing the Scientific Concept of Validity Can Help Cut Through the Hype\", as it resonates with my own experience in developing an EEG-based seizure detection system, where validating the accuracy of AI-driven insights was crucial. This experience has sparked my interest in exploring the potential of brain-computer interfaces (BCIs) for motor rehabilitation, and I believe Professor Davenport's expertise in critically evaluating the capabilities of emerging technologies like AI could provide valuable guidance in this pursuit. By working with Professor Davenport, I hope to leverage his insights on validity to develop more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 56,
+      "score": 80.0
+    },
+    {
+      "name": "Joshua A Welsh",
+      "openalex_id": "https://openalex.org/A5046116488",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 18924,
+      "works_count": 116,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Real-time, automated, standardized, and transparent analysis of microfluidic nanoparticle data with RPSPASS",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.03.30.715405"
+          },
+          {
+            "title": "Analysis of Urinary Extracellular Vesicles",
+            "year": 2026,
+            "url": "https://doi.org/10.1007/978-1-0716-4905-3_7"
+          },
+          {
+            "title": "Calibration of Flow Cytometers Enables Reproducible Measurements of Extracellular Vesicle Concentrations and Reference Range Establishment",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/jev2.70189"
+          },
+          {
+            "title": "Quantification and characterization of extracellular vesicles by flow cytometry",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/bs.ctm.2025.09.002"
+          },
+          {
+            "title": "Measuring the size of oil droplets in a flow cytometer using <scp>Mie</scp> resonances: A possible size calibration ladder for 0.5–6 μm",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/cyto.a.24912"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Welsh's work, such as the recent paper on \"Real-time, automated, standardized, and transparent analysis of microfluidic nanoparticle data with RPSPASS\", which highlights the potential for advanced signal processing techniques to enable innovative biomedical applications, an area that resonates with my own experience in developing signal processing algorithms for EEG-based seizure detection. The intersection of signal processing and biomedical engineering in Professor Welsh's research aligns with my academic background in Biomedical Engineering from IIT Hyderabad. This synergy sparks my interest in exploring how similar analytical approaches could be applied to brain-computer interfaces for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 57,
+      "score": 80.0
+    },
+    {
+      "name": "Kenneth W. Witwer",
+      "openalex_id": "https://openalex.org/A5078835957",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 37031,
+      "works_count": 256,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Extracellular Vesicles Favor Early Peripheral Immunosenescence Through Modulation of the Senescence‐Associated Secretory Phenotype in <scp>HIV</scp> Infection",
+            "year": 2025,
+            "url": "https://doi.org/10.1111/acel.70320"
+          },
+          {
+            "title": "Five Years of EVClub—From Journal Club to Worldwide Discussion Hub",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/jev2.70214"
+          },
+          {
+            "title": "Extracellular Vesicles From Multiple Sclerosis White Matter Exhibit Synaptic, Mitochondrial, Complement and Ageing‐Related Pathway Dysregulation",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/jev2.70197"
+          },
+          {
+            "title": "Enrichment of Immune Cell‐Derived Extracellular Vesicles From Plasma Using 35 and 70 nm Size‐Exclusion Chromatography Columns of Different Sizes",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/jex2.70098"
+          },
+          {
+            "title": "Extracellular Vesicles and B Cell Interactions: B-Side Track or Greatest Hit?",
+            "year": 2025,
+            "url": "https://doi.org/10.1021/acsnano.5c07444"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Witwer's work on extracellular vesicles, especially the recent paper \"Extracellular Vesicles From Multiple Sclerosis White Matter Exhibit Synaptic, Mitochondrial, Complement and Ageing‐Related Pathway Dysregulation\", as it highlights the complex interplay between neurological disorders and molecular mechanisms, which resonates with my background in developing EEG-based seizure detection systems. My experience in analyzing brain signals has sparked an interest in exploring the potential of brain-computer interfaces for motor rehabilitation, and I believe Professor Witwer's expertise in extracellular vesicles could provide valuable insights into the underlying biology of neurological disorders. By working with Professor Witwer, I hope to integrate my knowledge of neural signals with his expertise in extracellular vesicles to develop innovative BCI solutions for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 58,
+      "score": 80.0
+    },
+    {
+      "name": "Daniele Miorandi",
+      "openalex_id": "https://openalex.org/A5111465076",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 6592,
+      "works_count": 128,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Automated water lever and water surface velocity calculation from multimedia",
+            "year": 2019,
+            "url": "https://doi.org/10.5281/zenodo.3523170"
+          },
+          {
+            "title": "Blockchain enabled fog structure to provide data security in IoT\\n applications",
+            "year": 2019,
+            "url": "https://doi.org/10.48550/arxiv.1901.04830"
+          },
+          {
+            "title": "Adaptive Optimal Stochastic Control of Delay-Tolerant Networks",
+            "year": 2016,
+            "url": "https://doi.org/10.1109/tmc.2016.2611507"
+          },
+          {
+            "title": "Networked Smart Objects: Moving Data Processing Closer to the Source",
+            "year": 2016,
+            "url": "https://doi.org/10.1007/978-3-319-47075-7_4"
+          },
+          {
+            "title": "Understanding the Diffusion of YouTube Videos",
+            "year": 2016,
+            "url": "https://doi.org/10.1007/978-3-319-29228-1_26"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on \"Adaptive Optimal Stochastic Control of Delay-Tolerant Networks\" as it highlights the potential for adaptive control systems in complex networks, which I believe could be applied to the development of brain-computer interfaces for motor rehabilitation, a field that aligns with my research interests and builds upon my experience with signal processing in my EEG-based seizure detection thesis. My background in biomedical engineering has provided me with a solid foundation in signal processing and analysis, skills that could be leveraged to explore the application of adaptive control systems in BCI development. By working with you, I hope to explore the intersection of control systems and BCI, with a focus on motor rehabilitation applications.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 59,
+      "score": 80.0
+    },
+    {
+      "name": "Imrich Chlamtac",
+      "openalex_id": "https://openalex.org/A5048827940",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 18459,
+      "works_count": 392,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Special Issue on Computational Cognition and Perception for Humanized Computing",
+            "year": 2022,
+            "url": "https://doi.org/10.1007/s12652-022-04404-9"
+          },
+          {
+            "title": "Editorial: Smart Societies, Infrastructure, Systems, Technologies, and Applications",
+            "year": 2022,
+            "url": "https://doi.org/10.1007/s11036-022-01990-y"
+          },
+          {
+            "title": "Correction to: Energy-efficient routing in the proximity of a complicated hole in wireless sensor networks",
+            "year": 2021,
+            "url": "https://doi.org/10.1007/s11276-021-02607-0"
+          },
+          {
+            "title": "Energy-efficient routing in the proximity of a complicated hole in wireless sensor networks",
+            "year": 2021,
+            "url": "https://doi.org/10.1007/s11276-021-02569-3"
+          },
+          {
+            "title": "Use of Computational Intelligence Techniques for Designing Optical Networks*",
+            "year": 2018,
+            "url": "https://doi.org/10.1201/9781315220178-16"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to your work, particularly your editorial on \"Smart Societies, Infrastructure, Systems, Technologies, and Applications\", as it highlights the potential for technological advancements to improve human lives, which resonates with my own experience of developing an EEG-based seizure detection system and my desire to explore brain-computer interfaces for motor rehabilitation. My background in biomedical engineering has provided me with a strong foundation in signal processing and analysis, skills that I believe would be valuable in contributing to research in humanized computing. By working with you, I hope to leverage my technical expertise to develop innovative BCI solutions that can enhance the rehabilitation process for individuals with motor disorders.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 60,
+      "score": 80.0
+    },
+    {
+      "name": "Mathieu Jacomy",
+      "openalex_id": "https://openalex.org/A5072544873",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 14829,
+      "works_count": 96,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Visualisation for citizen participation: Data practices in the Copenhagen Climate Citizens' Assembly",
+            "year": 2026,
+            "url": "https://doi.org/10.21606/drs.2026.1296"
+          },
+          {
+            "title": "Grounding as Deflation:Turning the “AI Ghost” into a Stage for Friction",
+            "year": 2026,
+            "url": ""
+          },
+          {
+            "title": "Grounding AI",
+            "year": 2026,
+            "url": "https://doi.org/10.21827/69de53fee06e8"
+          },
+          {
+            "title": "Cluster Ambiguity in Networks as Substantive Knowledge",
+            "year": 2025,
+            "url": "https://doi.org/10.63744/f3l9hsfcgqvc"
+          },
+          {
+            "title": "Visualization & the Humanities - Bridging Communities, Building Practices",
+            "year": 2025,
+            "url": "https://doi.org/10.5281/zenodo.19696752"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on grounding AI, as seen in your paper \"Grounding as Deflation: Turning the “AI Ghost” into a Stage for Friction\", which resonates with my own experience of developing EEG-based seizure detection systems that rely on the intersection of human and machine interaction. My background in biomedical engineering has equipped me with a strong foundation in signal processing and neural interfaces, which I believe would be valuable in exploring the applications of BCI for motor rehabilitation. Your research on grounding AI concepts has the potential to inform the development of more effective and user-centered BCI systems for rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 61,
+      "score": 79.2
+    },
+    {
+      "name": "Moussa Ayyash",
+      "openalex_id": "https://openalex.org/A5050702557",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 10687,
+      "works_count": 96,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Preface",
+            "year": 2026,
+            "url": "https://doi.org/10.69709/caic.2025.139001"
+          },
+          {
+            "title": "Guest Editorial: Advances in Communication Technologies for Public Safety",
+            "year": 2025,
+            "url": "https://doi.org/10.1109/mcom.2025.11293134"
+          },
+          {
+            "title": "Optimal UAV deployment and LED power allocation strategies for VLC-enabled indoor communication networks",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.phycom.2025.102884"
+          },
+          {
+            "title": "Enhancing GNSS Resiliency Against Spoofing and Jamming Employing Deep Neural Networks",
+            "year": 2025,
+            "url": "https://doi.org/10.1109/wf-pst65083.2025.00039"
+          },
+          {
+            "title": "Message from the Technical Program Committee Co-Chairs",
+            "year": 2025,
+            "url": "https://doi.org/10.1109/wf-pst65083.2025.00005"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on \"Optimal UAV deployment and LED power allocation strategies for VLC-enabled indoor communication networks\" as it highlights the potential for innovative technologies to enhance communication systems, which resonates with my own experience in developing EEG-based seizure detection systems that rely on precise signal processing and transmission. My background in biomedical engineering has provided me with a solid foundation in signal processing, which I believe could be leveraged to explore the application of brain-computer interfaces in motor rehabilitation. By working with you, I hope to explore how advances in communication technologies can be integrated with BCI systems to improve their efficacy in rehabilitation contexts.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 62,
+      "score": 79.2
+    },
+    {
+      "name": "William E. Lorensen",
+      "openalex_id": "https://openalex.org/A5068438875",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 30957,
+      "works_count": 91,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Challenges in image-guided therapy system design",
+            "year": 2020,
+            "url": "https://doi.org/10.17615/he85-ae23"
+          },
+          {
+            "title": "History of the Marching Cubes Algorithm",
+            "year": 2020,
+            "url": "https://doi.org/10.1109/mcg.2020.2971284"
+          },
+          {
+            "title": "Increasing the impact of medical image computing using community-based open-access hackathons: The NA-MIC and 3D Slicer experience",
+            "year": 2016,
+            "url": "https://doi.org/10.1016/j.media.2016.06.035"
+          },
+          {
+            "title": "iTools: A Framework for Classification, Categorization and Integration of Computational Biology Resources",
+            "year": 2008,
+            "url": "https://doi.org/10.1371/journal.pone.0002265"
+          },
+          {
+            "title": "Challenges in image-guided therapy system design",
+            "year": 2007,
+            "url": "https://doi.org/10.1016/j.neuroimage.2007.04.026"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Lorensen's work, particularly his paper \"Increasing the impact of medical image computing using community-based open-access hackathons: The NA-MIC and 3D Slicer experience\", as it highlights the potential of collaborative approaches in advancing medical technologies, which resonates with my own experience of developing an EEG-based seizure detection system that could benefit from open-access tools and community-driven initiatives. My background in biomedical engineering, with a focus on neural interfaces, has sparked a keen interest in exploring brain-computer interfaces for motor rehabilitation. This alignment of interests suggests that Professor Lorensen's expertise could provide valuable guidance for my research aspirations.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 63,
+      "score": 78.2
+    },
+    {
+      "name": "Ryan Wright",
+      "openalex_id": "https://openalex.org/A5060691228",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 7001,
+      "works_count": 87,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Strengthening Incident Response: Lessons from Cybersecurity Tabletop Exercises for Rural Critical Infrastructure",
+            "year": 2025,
+            "url": "https://doi.org/10.62273/sacf5628"
+          },
+          {
+            "title": "Trust: A New Approach to Data Risk Management: The MongoDB Case Study",
+            "year": 2025,
+            "url": "https://doi.org/10.2139/ssrn.5255695"
+          },
+          {
+            "title": "United We Stand, Divided We Fall: An Autogenic Perspective on Empowering Cybersecurity in Organizations",
+            "year": 2024,
+            "url": "https://doi.org/10.25300/misq/2024/17211"
+          },
+          {
+            "title": "An Empirical Investigation of The Unintended Consequences of Vulnerability Assessments Leading to Betrayal",
+            "year": 2024,
+            "url": "https://doi.org/10.17705/1jais.00875"
+          },
+          {
+            "title": "Phishing Susceptibility in Context: A Multilevel Information Processing Perspective on Deception Detection",
+            "year": 2023,
+            "url": "https://doi.org/10.25300/misq/2022/16625"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Ryan Wright's work, particularly his paper \"United We Stand, Divided We Fall: An Autogenic Perspective on Empowering Cybersecurity in Organizations\", as it highlights the importance of integrated approaches, which resonates with my own experience of developing EEG-based seizure detection systems that require harmonious interaction between multiple components. This synergy is crucial in brain-computer interfaces, my research interest, where seamless communication between the brain and the computer is essential. By exploring BCI applications in motor rehabilitation, I believe Professor Wright's expertise in cybersecurity and risk management can provide valuable insights into developing secure and reliable BCI systems.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 64,
+      "score": 77.4
+    },
+    {
+      "name": "Bino John",
+      "openalex_id": "https://openalex.org/A5113997880",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 11994,
+      "works_count": 78,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Apoptotic signatures allow early and rapid screening of drug-induced liver injury to accelerate drug discovery",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s43856-025-01306-7"
+          },
+          {
+            "title": "A Deep Learning Framework for Causal Inference in Clinical Trial Design: The CURE AI Large Clinicogenomic Foundation Model",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.03.06.25323534"
+          },
+          {
+            "title": "Interpretable bilinear attention network with domain adaptation improves drug–target prediction",
+            "year": 2023,
+            "url": "https://doi.org/10.1038/s42256-022-00605-1"
+          },
+          {
+            "title": "PHEE: A Dataset for Pharmacovigilance Event Extraction from Text",
+            "year": 2022,
+            "url": "https://doi.org/10.48550/arxiv.2210.12560"
+          },
+          {
+            "title": "PHEE: A Dataset for Pharmacovigilance Event Extraction from Text",
+            "year": 2022,
+            "url": "https://doi.org/10.5281/zenodo.7689970"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Bino John's work because his paper \"A Deep Learning Framework for Causal Inference in Clinical Trial Design\" showcases the potential of AI in improving clinical outcomes, which resonates with my own experience in developing EEG-based seizure detection systems during my undergraduate thesis. The application of deep learning techniques in this paper highlights the possibility of similar approaches being used to enhance brain-computer interfaces for motor rehabilitation, an area I am eager to explore. By working with Professor John, I hope to leverage his expertise in AI-driven clinical trial design to inform the development of more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 65,
+      "score": 75.6
+    },
+    {
+      "name": "Curtis Rueden",
+      "openalex_id": "https://openalex.org/A5078540488",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 86863,
+      "works_count": 72,
+      "evidence": {
+        "papers": [
+          {
+            "title": "EpiCure (Epithelial Curation): a versatile and handy tool for curation of epithelial segmentation",
+            "year": 2026,
+            "url": "https://doi.org/10.64898/2026.03.27.714683"
+          },
+          {
+            "title": "SAMJ: Fast Image Annotation on ImageJ/Fiji via Segment Anything Model",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2506.02783"
+          },
+          {
+            "title": "SciJava Ops: an improved algorithms framework for Fiji and beyond",
+            "year": 2024,
+            "url": "https://doi.org/10.3389/fbinf.2024.1435733"
+          },
+          {
+            "title": "SciJava Ops: An Improved Algorithms Framework for Fiji and Beyond",
+            "year": 2024,
+            "url": "https://doi.org/10.48550/arxiv.2405.12385"
+          },
+          {
+            "title": "napari-imagej: ImageJ ecosystem access from napari",
+            "year": 2023,
+            "url": "https://doi.org/10.1038/s41592-023-01990-0"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work on image annotation, as seen in your paper \"SAMJ: Fast Image Annotation on ImageJ/Fiji via Segment Anything Model\", which I believe could be adapted to annotate EEG signals, a skill I developed during my thesis project on EEG-based seizure detection. The potential to apply such annotation techniques to brain-computer interface (BCI) research excites me, as it could enable more efficient analysis of neural data. This connection has led me to explore how your group's work could contribute to the development of BCI systems for motor rehabilitation, an area I am eager to investigate.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 66,
+      "score": 74.4
+    },
+    {
+      "name": "Theresa M. Vaughan",
+      "openalex_id": "https://openalex.org/A5027440225",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 18787,
+      "works_count": 66,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Soleus H-reflex size versus stimulation rate in the presence of background muscle activity: a methodological study",
+            "year": 2025,
+            "url": "https://doi.org/10.1007/s00221-025-07149-x"
+          },
+          {
+            "title": "Electrophysiological evidence of Hebbian plasticity in awake adult rats",
+            "year": 2025,
+            "url": "https://doi.org/10.1152/jn.00129.2025"
+          },
+          {
+            "title": "Special issue on brain–computer interfaces: highlighting research from the 10th International Brain–Computer Interface Meeting",
+            "year": 2025,
+            "url": "https://doi.org/10.1088/1741-2552/adcaed"
+          },
+          {
+            "title": "Soleus H-reflex size versus stimulation rate in the presence of background muscle activity: A methodological study",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.03.17.643784"
+          },
+          {
+            "title": "Master classes of the tenth international brain–computer interface meeting: showcasing the research of BCI trainees",
+            "year": 2025,
+            "url": "https://doi.org/10.1088/1741-2552/adb335"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Vaughan's work because her paper \"Electrophysiological evidence of Hebbian plasticity in awake adult rats\" demonstrates a deep understanding of neural plasticity, which is crucial for developing effective brain-computer interfaces for motor rehabilitation, an area I am eager to explore. My own undergraduate thesis on EEG-based seizure detection has provided me with a strong foundation in electrophysiology, and I believe that Professor Vaughan's expertise would be invaluable in helping me apply this knowledge to the development of BCIs for motor rehabilitation. By working with Professor Vaughan, I hope to leverage her expertise to investigate the potential of BCIs to induce Hebbian plasticity and promote motor recovery.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 67,
+      "score": 73.2
+    },
+    {
+      "name": "Benjamin Webb",
+      "openalex_id": "https://openalex.org/A5010129208",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 10607,
+      "works_count": 61,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Python package for handling ModelCIF mmCIF and BinaryCIF files",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.19503279"
+          },
+          {
+            "title": "Python package for handling IHM mmCIF and BinaryCIF files",
+            "year": 2026,
+            "url": "https://doi.org/10.5281/zenodo.19500916"
+          },
+          {
+            "title": "IHMValidation: Assessment of Integrative Structure Models Deposited to the Protein Data Bank",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.jmb.2025.169598"
+          },
+          {
+            "title": "RCSB Protein Data Bank: Delivering integrative structures alongside experimental structures and computed structure models",
+            "year": 2025,
+            "url": "https://doi.org/10.1093/nar/gkaf1187"
+          },
+          {
+            "title": "Recognizing amino acid sidechains in a medium‐resolution cryo‐electron density map",
+            "year": 2025,
+            "url": "https://doi.org/10.1002/pro.70217"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Benjamin Webb's work, particularly his recent paper on \"IHMValidation: Assessment of Integrative Structure Models Deposited to the Protein Data Bank\", as it highlights the importance of rigorous validation in computational models, a skill I believe will be essential in developing accurate brain-computer interfaces for motor rehabilitation, building on my experience with signal processing in my EEG-based seizure detection thesis. My background in biomedical engineering has provided me with a solid foundation in signal processing and analysis, which I hope to apply to the development of more sophisticated BCI systems. By working with Professor Webb, I aim to leverage his expertise in structural biology and computational modeling to inform the development of more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "reach",
+      "rank": 68,
+      "score": 72.2
+    },
+    {
+      "name": "Han-Seung Shin",
+      "openalex_id": "https://openalex.org/A5110480161",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 8894,
+      "works_count": 59,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Troxerutin as a bioactive flavonoid: Insights into its anticancer mechanisms and therapeutic applications",
+            "year": 2026,
+            "url": "https://doi.org/10.1016/j.ejmech.2026.118885"
+          },
+          {
+            "title": "A Review on 10 Traditional Medicinal Plants from Radix Group and Their Application in Skincare and Skin-Related Ailments",
+            "year": 2025,
+            "url": "https://doi.org/10.1007/s11655-025-4222-1"
+          },
+          {
+            "title": "Role of Major Bioactive Compounds in the Treatment of Anti-aging andSkincare: A Review",
+            "year": 2025,
+            "url": "https://doi.org/10.2174/0113892010390942250916184542"
+          },
+          {
+            "title": "Evaluation of acrolein content in food products from South Korea using LC-MS/MS",
+            "year": 2024,
+            "url": "https://doi.org/10.1016/j.jafr.2024.101550"
+          },
+          {
+            "title": "Development of a simultaneous analytical method for the dietary exposure determination of β-Carboline alkaloids in foods",
+            "year": 2024,
+            "url": "https://doi.org/10.1016/j.foodchem.2024.140546"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Han-Seung Shin's work, particularly the exploration of bioactive compounds in \"Troxerutin as a bioactive flavonoid: Insights into its anticancer mechanisms and therapeutic applications\", which resonates with my biomedical engineering background and its emphasis on applying technological innovations to improve human health. My experience with signal processing in EEG-based seizure detection has sparked an interest in applying similar principles to brain-computer interfaces for motor rehabilitation. The intersection of bioactive compounds and neurological applications in Professor Shin's research suggests a potential avenue for investigating novel BCI approaches.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 69,
+      "score": 71.8
+    },
+    {
+      "name": "Fei Jiang",
+      "openalex_id": "https://openalex.org/A5101990774",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 4938,
+      "works_count": 54,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Predictors of pain and cartilage damage in patellofemoral joint osteoarthritis: stair descent knee kinematics and kinetics",
+            "year": 2025,
+            "url": "https://doi.org/10.1136/bmjopen-2025-102121"
+          },
+          {
+            "title": "Cumulative caffeine exposure predicts neurodevelopmental outcomes in premature infants",
+            "year": 2025,
+            "url": "https://doi.org/10.1038/s41390-025-04387-1"
+          },
+          {
+            "title": "Patellar Cartilage Evolution is Linked to Intra-Limb Baseline Hip Femoral Cartilage: Longitudinal Compositional Multi-Joint Study",
+            "year": 2025,
+            "url": "https://doi.org/10.58530/2025/0559"
+          },
+          {
+            "title": "Research on Production Decision-Making of Assembly Enterprises Based on Dynamic Bayesian Sampling and Multi-Stage Optimization",
+            "year": 2025,
+            "url": "https://doi.org/10.54097/gdtf6q35"
+          },
+          {
+            "title": "Pre- or post-chemotherapy: effect on PSMA uptake",
+            "year": 2025,
+            "url": "https://doi.org/10.1186/s13550-025-01229-3"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Fei Jiang's work because their research on \"Cumulative caffeine exposure predicts neurodevelopmental outcomes in premature infants\" demonstrates a strong focus on understanding the complex relationships between neurological development and external factors, which resonates with my own experience working on EEG-based seizure detection and its potential applications in neurodevelopmental disorders. This overlap in interest has sparked my curiosity about exploring the potential of brain-computer interfaces for motor rehabilitation, a goal that aligns with the interdisciplinary approach evident in Professor Jiang's research. By working with Professor Jiang, I hope to leverage their expertise to investigate the neural mechanisms underlying motor rehabilitation and develop innovative BCI solutions.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 70,
+      "score": 70.8
+    },
+    {
+      "name": "N. Tzourio-Mazoyer",
+      "openalex_id": "https://openalex.org/A5111752493",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 22549,
+      "works_count": 52,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Neural support of manual preference revealed by BOLD variations during right and left finger-tapping in a sample of 287 healthy adults balanced for handedness",
+            "year": 2021,
+            "url": "https://doi.org/10.1080/1357650x.2020.1862142"
+          },
+          {
+            "title": "Large-scale plurimodal networks common to listening to, producing and reading word lists: an fMRI study combining task-induced activation and intrinsic connectivity in 144 right-handers",
+            "year": 2019,
+            "url": "https://doi.org/10.1007/s00429-019-01951-4"
+          },
+          {
+            "title": "Genetics of planum temporale asymmetry: Limited relevance to disorders and cognitive variability",
+            "year": 2019,
+            "url": ""
+          },
+          {
+            "title": "Large-Scale plurimodal networks common to listening, production and reading word-lists: an fmri study combining tasks-induced activation and intrinsic connectivity in 144 right-handers",
+            "year": 2018,
+            "url": "https://doi.org/10.1101/382960"
+          },
+          {
+            "title": "Discrepancy between real-world and standard EEG locations in NIRI",
+            "year": 2018,
+            "url": ""
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor N. Tzourio-Mazoyer's work because their study on \"Neural support of manual preference revealed by BOLD variations during right and left finger-tapping\" resonates with my own research interests in brain-computer interfaces, especially in the context of motor rehabilitation. My background in EEG-based seizure detection has provided me with a strong foundation in neural signal processing, which I believe could be leveraged to investigate the neural mechanisms underlying motor control and rehabilitation. By exploring the neural correlates of manual preference, I hope to contribute to the development of more effective BCI systems for motor rehabilitation under Professor Tzourio-Mazoyer's guidance.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 71,
+      "score": 70.4
+    },
+    {
+      "name": "Sebastiaan Theodorus Michaël Peek",
+      "openalex_id": "https://openalex.org/A5035950418",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 22238,
+      "works_count": 50,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Changing roles in interdisciplinary Research-through-Design",
+            "year": 2023,
+            "url": "https://doi.org/10.1201/b22630-28"
+          },
+          {
+            "title": "LivingMoments: Bespoke Social Communication for People living with Dementia and their Relatives",
+            "year": 2022,
+            "url": "https://doi.org/10.1145/3491102.3517430"
+          },
+          {
+            "title": "Process and Information Needs When Searching for and Selecting Apps for Smoking Cessation: Qualitative Study Using Contextual Inquiry",
+            "year": 2022,
+            "url": "https://doi.org/10.2196/32628"
+          },
+          {
+            "title": "Process and Information Needs When Searching for and Selecting Apps for Smoking Cessation: Qualitative Study Using Contextual Inquiry (Preprint)",
+            "year": 2021,
+            "url": "https://doi.org/10.2196/preprints.32628"
+          },
+          {
+            "title": "Attitudes towards a sensor-feedback technology in gait rehabilitation of patients after stroke",
+            "year": 2021,
+            "url": "https://doi.org/10.1080/17483107.2021.1936664"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Sebastiaan Theodorus Michaël Peek's work, particularly his paper \"LivingMoments: Bespoke Social Communication for People living with Dementia and their Relatives\", as it demonstrates a commitment to designing assistive technologies that improve human interaction, which resonates with my own experience in developing an EEG-based seizure detection system that aims to enhance the quality of life for individuals with neurological disorders. The intersection of technology and human-centered design in this paper aligns with my research interests in brain-computer interfaces, and I believe Professor Peek's expertise would be invaluable in exploring the application of BCI for motor rehabilitation. By working with Professor Peek, I hope to leverage his insights on designing user-centered technologies to develop more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 72,
+      "score": 70.0
+    },
+    {
+      "name": "Antoine Daina",
+      "openalex_id": "https://openalex.org/A5088300158",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 28737,
+      "works_count": 48,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Knowledge-guided machine-learning and reverse screening combined method to predict cancer cell line responses to cytotoxic molecules",
+            "year": 2025,
+            "url": "https://doi.org/10.64898/2025.12.16.694721"
+          },
+          {
+            "title": "Rethinking Molecular Beauty in the Deep Learning Era",
+            "year": 2025,
+            "url": "https://doi.org/10.64898/2025.12.03.692079"
+          },
+          {
+            "title": "Testing the predictive power of reverse screening to infer drug targets, with the help of machine learning",
+            "year": 2024,
+            "url": "https://doi.org/10.1038/s42004-024-01179-2"
+          },
+          {
+            "title": "SwissDock 2024: major enhancements for small-molecule docking with Attracting Cavities and AutoDock Vina",
+            "year": 2024,
+            "url": "https://doi.org/10.1093/nar/gkae300"
+          },
+          {
+            "title": "Open Access Databases and Datasets for Computer‐Aided Drug Design. A Short List Used in the Molecular Modelling Group of the <scp>SIB</scp>",
+            "year": 2023,
+            "url": "https://doi.org/10.1002/9783527830497.ch1"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to Professor Antoine Daina's work because his paper \"Rethinking Molecular Beauty in the Deep Learning Era\" highlights the potential of machine learning in revolutionizing traditional approaches, which resonates with my own experience of leveraging machine learning for EEG-based seizure detection in my thesis. The intersection of machine learning and biomedical applications in this paper sparks my interest in exploring similar synergies in the development of brain-computer interfaces for motor rehabilitation. By working with Professor Daina, I hope to adapt his innovative approach to machine learning in molecular beauty to inform the design of more effective BCI systems.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 73,
+      "score": 69.6
+    },
+    {
+      "name": "Ravi Kalakota",
+      "openalex_id": "https://openalex.org/A5019692219",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 7480,
+      "works_count": 37,
+      "evidence": {
+        "papers": [
+          {
+            "title": "The potential for artificial intelligence in healthcare",
+            "year": 2019,
+            "url": "https://doi.org/10.7861/futurehosp.6-2-94"
+          },
+          {
+            "title": "Mobile Applications for Adaptive Supply Chains",
+            "year": 2011,
+            "url": "https://doi.org/10.4018/9781591400523.ch013"
+          },
+          {
+            "title": "Mobile Applications for Adaptive Supply Chains",
+            "year": 2011,
+            "url": "https://doi.org/10.4018/9781591400523.ch013.ch000"
+          },
+          {
+            "title": "The Neo-Intermediation",
+            "year": 2005,
+            "url": "https://doi.org/10.1007/0-306-47548-0_3"
+          },
+          {
+            "title": "Agile Enterprises and Offshore Outsourcing",
+            "year": 2005,
+            "url": "https://doi.org/10.1007/0-387-25078-6_7"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Ravi Kalakota's research because his work on \"The potential for artificial intelligence in healthcare\" (2019) highlights the vast opportunities for AI applications in medical fields, which resonates with my own experience in developing an EEG-based seizure detection system for my undergraduate thesis. This intersection of AI and healthcare has sparked my interest in exploring its potential for brain-computer interfaces, particularly for motor rehabilitation. By working with Professor Kalakota, I hope to leverage his expertise in AI for healthcare to inform and enhance my own research in BCI development.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 74,
+      "score": 67.4
+    },
+    {
+      "name": "François Tadel",
+      "openalex_id": "https://openalex.org/A5033655334",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 6232,
+      "works_count": 36,
+      "evidence": {
+        "papers": [
+          {
+            "title": "sEEG-Suite: An Interactive Pipeline for Semi-Automated Contact Localization and Anatomical Labeling with Brainstorm",
+            "year": 2025,
+            "url": "https://doi.org/10.1101/2025.09.16.676602"
+          },
+          {
+            "title": "NIRSTORM: a Brainstorm extension dedicated to functional near-infrared spectroscopy data analysis, advanced 3D reconstructions, and optimal probe design",
+            "year": 2025,
+            "url": "https://doi.org/10.1117/1.nph.12.2.025011"
+          },
+          {
+            "title": "NIRSTORM: a Brainstorm extension dedicated to functional Near Infrared Spectroscopy (fNIRS) data analysis, advanced 3D reconstructions, and optimal probe design",
+            "year": 2024,
+            "url": "https://doi.org/10.1101/2024.09.05.611463"
+          },
+          {
+            "title": "Brainstorm-DUNEuro: An integrated and user-friendly Finite Element Method for modeling electromagnetic brain activity",
+            "year": 2023,
+            "url": "https://doi.org/10.1016/j.neuroimage.2022.119851"
+          },
+          {
+            "title": "Variability of Single Pulse Electrical Stimulation Responses Recorded with Intracranial Electroencephalography in Epileptic Patients",
+            "year": 2022,
+            "url": "https://doi.org/10.1007/s10548-022-00928-7"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am particularly drawn to your work, especially your paper \"sEEG-Suite: An Interactive Pipeline for Semi-Automated Contact Localization and Anatomical Labeling with Brainstorm\", as it demonstrates a strong focus on developing innovative tools for brain signal analysis, which aligns with my own experience in working with EEG signals during my thesis on EEG-based seizure detection. The potential applications of such tools in brain-computer interfaces, especially for motor rehabilitation, excites me and I believe that your expertise would be invaluable in helping me explore this area. By working with you, I hope to leverage your expertise in developing advanced signal analysis pipelines to inform the design of more effective BCI systems for motor rehabilitation.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 75,
+      "score": 67.2
+    },
+    {
+      "name": "Liu Yang",
+      "openalex_id": "https://openalex.org/A5100760787",
+      "institution": "Unknown Institution",
+      "institution_type": "",
+      "country": "",
+      "email": null,
+      "research_focus": "brain-computer interfaces",
+      "cited_by_count": 8949,
+      "works_count": 35,
+      "evidence": {
+        "papers": [
+          {
+            "title": "Alleviating User-Sensitive bias with Fair Generative Sequential Recommendation Model",
+            "year": 2025,
+            "url": "https://doi.org/10.48550/arxiv.2506.19777"
+          },
+          {
+            "title": "Fine-tune language models as multi-modal differential equation solvers",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.neunet.2025.107455"
+          },
+          {
+            "title": "PDE generalization of in-context operator networks: A study on 1D scalar nonlinear conservation laws",
+            "year": 2024,
+            "url": "https://doi.org/10.1016/j.jcp.2024.113379"
+          },
+          {
+            "title": "In-context operator learning with data prompts for differential equation problems",
+            "year": 2023,
+            "url": "https://doi.org/10.1073/pnas.2310142120"
+          },
+          {
+            "title": "In-Context Operator Learning with Data Prompts for Differential Equation Problems",
+            "year": 2023,
+            "url": "https://doi.org/10.48550/arxiv.2304.07993"
+          }
+        ],
+        "grants": []
+      },
+      "why_match": "I am drawn to Professor Liu Yang's work, particularly the \"Fine-tune language models as multi-modal differential equation solvers\" paper, as it highlights the potential of novel problem-solving approaches, which resonates with my experience in developing innovative signal processing techniques for EEG-based seizure detection during my undergraduate thesis. The intersection of signal processing and machine learning in this paper sparks my interest in exploring similar synergies in brain-computer interfaces, especially for motor rehabilitation applications. By working with Professor Liu Yang, I hope to leverage such interdisciplinary approaches to drive advancements in BCI technology.",
+      "open_positions": [],
+      "tier": "target",
+      "rank": 76,
+      "score": 67.0
+    }
+  ]
+}
